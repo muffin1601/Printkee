@@ -1,0 +1,42 @@
+{
+ "classification_counts": {
+  "KEEP AND INDEX": 111,
+  "REDIRECT TO RELEVANT PAGE": 98,
+  "REQUIRES CONTENT APPROVAL": 123,
+  "RESTORE AND INDEX": 128,
+  "REQUIRES MANUAL GOOGLE VERIFICATION": 10,
+  "CONSOLIDATE DUPLICATE": 60,
+  "INTENTIONAL NOINDEX": 33,
+  "INTENTIONAL 404/410": 15
+ },
+ "original_374": {
+  "Alternate page with proper canonical tag || INTENTIONAL 404/410": 3,
+  "Alternate page with proper canonical tag || REDIRECT TO RELEVANT PAGE": 17,
+  "Blocked by robots.txt || INTENTIONAL NOINDEX": 3,
+  "Crawled - currently not indexed || INTENTIONAL 404/410": 4,
+  "Crawled - currently not indexed || INTENTIONAL NOINDEX": 15,
+  "Crawled - currently not indexed || KEEP AND INDEX": 11,
+  "Crawled - currently not indexed || REDIRECT TO RELEVANT PAGE": 17,
+  "Crawled - currently not indexed || REQUIRES CONTENT APPROVAL": 87,
+  "Crawled - currently not indexed || REQUIRES MANUAL GOOGLE VERIFICATION": 7,
+  "Crawled - currently not indexed || RESTORE AND INDEX": 69,
+  "Discovered - currently not indexed || CONSOLIDATE DUPLICATE": 11,
+  "Discovered - currently not indexed || REQUIRES CONTENT APPROVAL": 2,
+  "Discovered - currently not indexed || REQUIRES MANUAL GOOGLE VERIFICATION": 3,
+  "Duplicate without user-selected canonical || INTENTIONAL NOINDEX": 7,
+  "Duplicate without user-selected canonical || REDIRECT TO RELEVANT PAGE": 7,
+  "Duplicate, Google chose different canonical than user || INTENTIONAL 404/410": 1,
+  "Duplicate, Google chose different canonical than user || REDIRECT TO RELEVANT PAGE": 2,
+  "Duplicate, Google chose different canonical than user || REQUIRES CONTENT APPROVAL": 2,
+  "Excluded by \u2018noindex\u2019 tag || INTENTIONAL NOINDEX": 1,
+  "Excluded by \u2018noindex\u2019 tag || REDIRECT TO RELEVANT PAGE": 1,
+  "Excluded by \u2018noindex\u2019 tag || REQUIRES CONTENT APPROVAL": 1,
+  "Excluded by \u2018noindex\u2019 tag || RESTORE AND INDEX": 43,
+  "Not found (404) || INTENTIONAL 404/410": 7,
+  "Not found (404) || REDIRECT TO RELEVANT PAGE": 47,
+  "Page with redirect || REDIRECT TO RELEVANT PAGE": 6
+ },
+ "master_rows": 578,
+ "sitemap_before": 216,
+ "sitemap_after": 372
+}

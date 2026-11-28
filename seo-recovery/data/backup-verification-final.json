@@ -1,0 +1,75 @@
+{
+  "readable": true,
+  "createdAt": "2026-11-28T06:44:09.475Z",
+  "collections": [
+    {
+      "name": "adminauditevents",
+      "count": 1
+    },
+    {
+      "name": "banners",
+      "count": 0
+    },
+    {
+      "name": "blogs",
+      "count": 5
+    },
+    {
+      "name": "brands",
+      "count": 12
+    },
+    {
+      "name": "categories",
+      "count": 8
+    },
+    {
+      "name": "newslettersubscribers",
+      "count": 0
+    },
+    {
+      "name": "newyearpages",
+      "count": 1
+    },
+    {
+      "name": "products",
+      "count": 234
+    },
+    {
+      "name": "seoauditevents",
+      "count": 1
+    },
+    {
+      "name": "seocandidates",
+      "count": 0
+    },
+    {
+      "name": "seokeywords",
+      "count": 2796
+    },
+    {
+      "name": "seolocations",
+      "count": 0
+    },
+    {
+      "name": "seoopportunities",
+      "count": 22
+    },
+    {
+      "name": "seopages",
+      "count": 0
+    },
+    {
+      "name": "seotaxonomies",
+      "count": 34
+    },
+    {
+      "name": "subcategories",
+      "count": 40
+    },
+    {
+      "name": "visitors",
+      "count": 216
+    }
+  ],
+  "documents": 3370
+}

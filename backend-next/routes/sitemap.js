@@ -18,8 +18,8 @@ const { evaluatePublicProductSeo } = require("../services/productSeoGate");
 router.get("/sitemap-data", async (req, res) => {
   try {
     const [categories, subcategories, products, blogs, brands, seoPages] = await Promise.all([
-      Category.find({ isActive: { $ne: false } }, "slug updatedAt").lean(),
-      Subcategory.find({ isActive: { $ne: false } }, "slug updatedAt").populate("category", "slug isActive").lean(),
+      Category.find({ isActive: { $ne: false } }, "name slug updatedAt").lean(),
+      Subcategory.find({ isActive: { $ne: false } }, "name slug updatedAt").populate("category", "slug isActive").lean(),
       // Keep Mongoose defaults for the same Gate V2 fingerprint used by product-fetch.
       // Only URLs that can resolve to a public product page belong in the sitemap.
       Product.find({ isActive: true, status: "published", deletedAt: null })

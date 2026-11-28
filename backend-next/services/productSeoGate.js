@@ -1,16 +1,25 @@
-// Gate V2 is opt-in. The default path retains the existing production decision.
+// Public product indexability selector — shared by product-fetch and sitemap-data.
+//
+// Default (2026-11-28 recovery): evidence-based policy in productIndexPolicy.js.
+// Rollback switches (no code change, restart backend):
+//   PRODUCT_SEO_POLICY=legacy            -> previous word-count gate (productSeoQuality.js)
+//   PRODUCT_SEO_GATE_V2_ENABLED=true     -> approval-ledger Gate V2 (unchanged, opt-in)
 const fs = require("node:fs");
 const path = require("node:path");
 const crypto = require("node:crypto");
 const { evaluateProductSeo } = require("./productSeoQuality");
 const { evaluateProductSeoCandidate } = require("./productSeoQualityCandidate");
+const { evaluateProductIndexability } = require("./productIndexPolicy");
 
 const enabled = () => process.env.PRODUCT_SEO_GATE_V2_ENABLED === "true";
+const legacy = () => process.env.PRODUCT_SEO_POLICY === "legacy";
+
+const defaultEvaluator = (product) => (legacy() ? evaluateProductSeo(product) : evaluateProductIndexability(product));
 
 function createProductSeoGate({ v2Enabled = false, reviewContext = {} } = {}) {
   return (product) => v2Enabled
     ? evaluateProductSeoCandidate(product, reviewContext)
-    : evaluateProductSeo(product);
+    : defaultEvaluator(product);
 }
 
 let ledgerCache;
@@ -46,7 +55,7 @@ function digestLocalImage(product) {
 }
 
 function evaluatePublicProductSeo(product) {
-  if (!enabled()) return evaluateProductSeo(product);
+  if (!enabled()) return defaultEvaluator(product);
   const ledger = loadReviewLedger();
   const p = typeof product.toObject === "function" ? product.toObject() : product;
   const id = String(p._id || p.id || "");
@@ -63,4 +72,4 @@ function evaluatePublicProductSeo(product) {
 // Refuse to start an enabled rollout without its review evidence.
 if (enabled()) loadReviewLedger();
 
-module.exports = { createProductSeoGate, evaluatePublicProductSeo, loadReviewLedger, digestLocalImage, enabled };
+module.exports = { createProductSeoGate, evaluatePublicProductSeo, loadReviewLedger, digestLocalImage, enabled, legacy };

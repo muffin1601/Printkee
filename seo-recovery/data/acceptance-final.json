@@ -1,0 +1,36 @@
+{
+ "crawled": 577,
+ "sitemap_urls": 372,
+ "status": {
+  "200": 553,
+  "404": 24
+ },
+ "noindex_200_pages": [
+  "https://printkee.com/blogs/post",
+  "https://printkee.com/customize",
+  "https://printkee.com/customize/polotshirt",
+  "https://printkee.com/customize/roundneck",
+  "https://printkee.com/search?q=%7Bsearch_term_string%7D"
+ ],
+ "failures": {
+  "redirect ends in non-200": [
+   7,
+   [
+    "https://www.printkee.com/details -> https://printkee.com/details 404",
+    "https://www.printkee.com/details/PRD-417430 -> https://printkee.com/details/PRD-417430 404",
+    "https://www.printkee.com/details/PRD-720701 -> https://printkee.com/details/PRD-720701 404",
+    "https://www.printkee.com/details/PRD-746108 -> https://printkee.com/details/PRD-746108 404",
+    "https://www.printkee.com/details/PRD-928301 -> https://printkee.com/details/PRD-928301 404",
+    "https://www.printkee.com/details/__CANONICAL__ -> https://printkee.com/details/__CANONICAL__ 404",
+    "https://www.printkee.com/give-away-items-in-dubai -> https://printkee.com/give-away-items-in-dubai 404"
+   ]
+  ],
+  "redirect chain > 1 hop": [
+   2,
+   [
+    "https://printkee.com/bags-and-travel/backpacks/economy-corporate-backpackhttps://printkee.com/bags-and-travel/backpacks/__CANONICAL__ (2)",
+    "https://printkee.com/bags-and-travel/backpacks/economy-corporate-backpackhttps://printkee.com/bags-and-travel/backpacks/economy-corporate-backpack (2)"
+   ]
+  ]
+ }
+}

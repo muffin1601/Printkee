@@ -1,4 +1,5 @@
 import seeds from "./keywordSolutionSeeds.js";
+import solutionPageContent, { solutionHubContent } from "./solutionPageContent.js";
 import { SITE_URL } from "../lib/siteConfig.js";
 
 const guidanceByCluster = {
@@ -161,9 +162,34 @@ const buildPage = (seed) => {
   };
 };
 
-const builtPages = seeds.map(buildPage);
+// Hand-written per-slug content overrides the generic template. Slug, path,
+// canonical, robots and sitemap membership always come from the seed.
+const applyContent = (page) => {
+  const content = solutionPageContent[page.slug];
+  if (!content) return page;
+  const bodyContent = [content.audience, content.recommendations, content.customization].filter(Boolean).join("\n\n");
+  return {
+    ...page,
+    seoTitle: content.seoTitle || page.seoTitle,
+    metaDescription: content.metaDescription || page.metaDescription,
+    h1: content.h1 || page.h1,
+    intro: content.intro || page.intro,
+    bodyContent: bodyContent || page.bodyContent,
+    contentBlocks: content.contentBlocks?.length ? content.contentBlocks : page.contentBlocks,
+    faqs: content.faqs?.length ? content.faqs : page.faqs,
+    featuredHeading: page.robots.index ? content.featuredHeading || page.featuredHeading : page.featuredHeading,
+    ctaText: content.ctaText || page.ctaText,
+    ogTitle: content.h1 || page.ogTitle,
+    ogDescription: content.metaDescription || page.ogDescription,
+    // Live products replace the static collection link at request time (lib/seoLanding.js).
+    productSource: page.robots.index ? content.productSource : undefined,
+    relatedSolutionSlugs: content.related || [],
+  };
+};
 
-const solutionHub = {
+const builtPages = seeds.map(buildPage).map(applyContent);
+
+const solutionHubBase = {
   name: "Corporate Gifting and Merchandise Solutions",
   path: "/solutions",
   slug: "solutions",
@@ -207,9 +233,20 @@ const solutionHub = {
   schemaOptions: { collectionPage: true, breadcrumb: true, itemList: true, faq: true },
 };
 
+const solutionHub = {
+  ...solutionHubBase,
+  ...solutionHubContent,
+  ogDescription: solutionHubContent.metaDescription || solutionHubBase.ogDescription,
+};
+
+const pagesBySlug = Object.fromEntries(builtPages.map((page) => [page.slug, page]));
+
 export const keywordSolutionPages = Object.fromEntries([solutionHub, ...builtPages].map((page) => {
-  const relatedPages = builtPages
-    .filter((candidate) => candidate.path !== page.path && candidate.subcategory === page.subcategory && candidate.robots.index)
+  const curated = (page.relatedSolutionSlugs || []).map((slug) => pagesBySlug[slug]).filter(Boolean);
+  const sameCluster = builtPages.filter((candidate) => candidate.subcategory === page.subcategory);
+  const seen = new Set([page.path]);
+  const relatedPages = [...curated, ...sameCluster]
+    .filter((candidate) => candidate.robots.index && !seen.has(candidate.path) && seen.add(candidate.path))
     .slice(0, 4)
     .map((candidate) => ({ label: candidate.name, url: candidate.path }));
   return [page.path, { ...page, relatedPages: page.path === "/solutions" ? [] : [{ label: "All solution themes", url: "/solutions" }, ...relatedPages] }];

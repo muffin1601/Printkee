@@ -1,0 +1,73 @@
+
+> frontend-next@0.1.0 build
+> next build
+
+▲ Next.js 16.3.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 26ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1157ms
+  Running TypeScript ...
+  Finished TypeScript in 1798ms ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/32) ...
+  Generating static pages using 11 workers (8/32) 
+  Generating static pages using 11 workers (16/32) 
+  Generating static pages using 11 workers (24/32) 
+✓ Generating static pages using 11 workers (32/32) in 520ms
+  Finalizing page optimization ...
+
+Route (app)                                                     Revalidate  Expire
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /[category]
+├ ƒ /[category]/[subcategory]
+├ ƒ /[category]/[subcategory]/[product]
+├ ○ /about
+├ ○ /admin
+├ ○ /admin/banners
+├ ○ /admin/blogs
+├ ○ /admin/categories
+├ ○ /admin/new-year-2027
+├ ○ /admin/product-seo
+├ ○ /admin/products
+├ ○ /admin/seo
+├ ○ /admin/subcategories
+├ ƒ /api/crm-lead
+├ ƒ /blog/[id]
+├ ○ /blog/best-corporate-diwali-gifts-delhi-ncr-2026
+├ ○ /blog/corporate-diwali-gifts-buying-guide-2026
+├ ƒ /blogs
+├ ○ /blogs/post
+├ ○ /brands                                                             1h      1y
+├ ƒ /brands/[brand]
+├ ○ /contact
+├ ○ /corporate-gifting                                                  1h      1y
+├ ○ /customize
+├ ƒ /customize/[productType]
+├ ○ /industries                                                         1h      1y
+├ ○ /locations
+├ ○ /login
+├ ƒ /new-year-2027
+├   /new-year-2027/hampers/[slug]
+│ ├ ● /new-year-2027/hampers/executive-notebook-pen-bottle-kit
+│ └ ● /new-year-2027/hampers/notebook-pen-bottle-gift-kit
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /search
+├ ƒ /sitemap
+├ ƒ /sitemap-index.xml
+├ ƒ /sitemap.xml
+├ ƒ /sitemaps/[segment]
+└ ○ /use-cases                                                          1h      1y
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

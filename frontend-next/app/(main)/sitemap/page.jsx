@@ -2,6 +2,7 @@ import Link from "next/link";
 import styles from "@/styles/Sitemap.module.css";
 import { catalogSeoGroups } from "@/data/catalogSeoPages";
 import { keywordSolutionPages } from "@/data/keywordSolutionPages";
+import { toPublicSubcategorySlug } from "@/lib/siteConfig";
 
 export const metadata = {
   title: { absolute: "Sitemap | Printkee" },
@@ -31,7 +32,9 @@ const sections = [
   },
   ...catalogSeoGroups.map((group) => ({
     title: `Custom ${group.label}`,
-    links: group.pages.map((page) => ({ label: page.name, href: page.path })),
+    links: group.pages
+      .filter((page) => page.canonicalUrl === `https://printkee.com${page.path}`)
+      .map((page) => ({ label: page.name, href: page.path })),
   })),
   {
     title: "Location Hubs",
@@ -72,12 +75,14 @@ const sections = [
   {
     title: "Company",
     links: [
-      { label: "About Us",     href: "/about" },
-      { label: "Our Services", href: "/contact" },
-      { label: "Bulk Orders",  href: "/contact" },
-      { label: "Industries",   href: "/contact" },
-      { label: "Blog",         href: "/blogs" },
-      { label: "Contact Us",   href: "/contact" },
+      { label: "About Us",            href: "/about" },
+      { label: "Corporate Gifting",   href: "/corporate-gifting" },
+      { label: "Solutions",           href: "/solutions" },
+      { label: "Industries",          href: "/industries" },
+      { label: "Use Cases",           href: "/use-cases" },
+      { label: "New Year 2027 Gifts", href: "/new-year-2027" },
+      { label: "Blog",                href: "/blogs" },
+      { label: "Contact Us",          href: "/contact" },
     ],
   },
   {
@@ -91,15 +96,35 @@ const sections = [
 
 export default async function Sitemap() {
   let approvedPages = [];
+  let collectionLinks = [];
+  const backend = process.env.BACKEND_URL || "http://localhost:5031";
   try {
-    const backend = process.env.BACKEND_URL || "http://localhost:5031";
     const response = await fetch(`${backend}/api/seo-pages/indexable`, { cache: "no-store" });
     if (response.ok) approvedPages = await response.json();
   } catch {}
-  const visibleSections = approvedPages.length ? [...sections, {
-    title: "Approved commercial guides",
-    links: approvedPages.map((page) => ({ label: page.name || page.h1 || page.primaryKeyword, href: page.path })),
-  }] : sections;
+  // Crawlable links to every live product collection (subcategory), from the same
+  // data source as the XML sitemap, so no collection depends on JS navigation.
+  try {
+    const response = await fetch(`${backend}/api/sitemap-data`, { cache: "no-store" });
+    if (response.ok) {
+      const { subcategories = [] } = await response.json();
+      collectionLinks = subcategories
+        .filter((sub) => sub.slug && sub.category?.slug && sub.category.isActive !== false)
+        .map((sub) => ({
+          label: sub.name || sub.slug,
+          href: `/${sub.category.slug}/${toPublicSubcategorySlug(sub.slug)}`,
+        }))
+        .sort((a, b) => a.href.localeCompare(b.href));
+    }
+  } catch {}
+  const visibleSections = [
+    ...sections,
+    ...(collectionLinks.length ? [{ title: "Product Collections", links: collectionLinks }] : []),
+    ...(approvedPages.length ? [{
+      title: "Approved commercial guides",
+      links: approvedPages.map((page) => ({ label: page.name || page.h1 || page.primaryKeyword, href: page.path })),
+    }] : []),
+  ];
   return (
     <div className={styles.page}>
 
@@ -122,7 +147,7 @@ export default async function Sitemap() {
               <h2 className={styles.sectionTitle}>{title}</h2>
               <ul className={styles.list}>
                 {links.map(({ label, href }) => (
-                  <li key={label} className={styles.item}>
+                  <li key={`${label}-${href}`} className={styles.item}>
                     <Link href={href} className={styles.link}>
                       <span className={styles.arrow} aria-hidden="true">›</span>
                       {label}

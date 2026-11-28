@@ -8,18 +8,19 @@ import { getSeoLandingPage, pathFromSegments, seoLandingMetadata } from "../../.
 const BASE = "https://printkee.com";
 const BACKEND = process.env.BACKEND_URL;
 
+// Returns the product payload, or null only when the backend confirms 404.
+// Any other failure (network error, timeout, 5xx) is thrown so the response is a
+// temporary 5xx instead of a false "Not found" that makes Google drop the URL.
 async function getProduct(category, subcategory, product) {
   const backendSubcategory = toBackendSubcategorySlug(subcategory);
   const backendProduct = toBackendProductSlug(product);
-  try {
-    const res = await fetch(
-      `${BACKEND}/api/product/product-fetch/${encodeURIComponent(category)}/${encodeURIComponent(backendSubcategory)}/${encodeURIComponent(backendProduct)}`,
-      { cache: "no-store" }
-    );
-    return res.ok ? neutralizeUnverifiedClaims(await res.json()) : null;
-  } catch {
-    return null;
-  }
+  const res = await fetch(
+    `${BACKEND}/api/product/product-fetch/${encodeURIComponent(category)}/${encodeURIComponent(backendSubcategory)}/${encodeURIComponent(backendProduct)}`,
+    { cache: "no-store" }
+  );
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Product API returned ${res.status} for ${category}/${subcategory}/${product}`);
+  return neutralizeUnverifiedClaims(await res.json());
 }
 
 async function getRelatedProducts(category, subcategory, product) {
@@ -56,8 +57,13 @@ export async function generateMetadata({ params }) {
     `Explore premium ${prod?.name} from our ${sub?.name} range.`;
   const rawTitle = prod?.seo?.metaTitle || `${prod?.name} | ${sub?.name}`;
   const title = brandedTitle(rawTitle);
-  const image = prod?.images?.[0]?.url;
-  const indexable = data.seoQuality?.eligible === true && canonical === requestedCanonical;
+  const rawImage = prod?.images?.[0]?.url;
+  const image = rawImage && !rawImage.startsWith("http") ? `${BASE}${encodeURI(rawImage)}` : rawImage;
+  // Self-canonical eligible products are indexable. A consolidated variant keeps
+  // "index" with a canonical to its preferred URL (no noindex + canonical mix).
+  const consolidated = Boolean(data.seoQuality?.consolidatedTo) && canonical === data.seoQuality.consolidatedTo;
+  const indexable = (data.seoQuality?.eligible === true && canonical === requestedCanonical) || consolidated;
+  const imageAlt = prod?.images?.[0]?.altText || prod?.name;
 
   return {
     title: { absolute: title },
@@ -79,7 +85,7 @@ export async function generateMetadata({ params }) {
       description: desc,
       url: canonical,
       type: "website",
-      images: image ? [{ url: image, alt: prod?.name }] : [],
+      images: image ? [{ url: image, alt: imageAlt }] : [],
     },
     twitter: {
       card: "summary_large_image",
@@ -132,9 +138,12 @@ export default async function ProductPage({ params }) {
           productData.description?.short ||
           (productData.description?.long || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() ||
           productData.name,
-        image: productData.images?.map((img) => img.url) || [],
+        url: canonical,
+        image: [...(productData.images || []), ...(productData.subImages || [])]
+          .map((img) => img?.url).filter(Boolean)
+          .map((url) => (url.startsWith("http") ? url : `${BASE}${url.startsWith("/") ? "" : "/"}${encodeURI(url)}`)),
         sku: productData.sku || undefined,
-        brand: { "@type": "Brand", name: "Printkee" },
+        category: [categoryData?.name, subcategoryData?.name].filter(Boolean).join(" > ") || undefined,
         material: productData.attributes?.material || undefined,
         size: productData.attributes?.size?.join(", ") || undefined,
         weight: productData.attributes?.weight || undefined,

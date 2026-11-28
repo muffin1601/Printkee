@@ -1,0 +1,8 @@
+﻿url,local_status,in_local_sitemap,internal_link_sources,result,production_release
+https://printkee.com/$,404,False,,PASS locally,NOT DEPLOYED
+https://printkee.com/&,404,False,,PASS locally,NOT DEPLOYED
+https://printkee.com/details/PRD-236593,404,False,,PASS locally,NOT DEPLOYED
+https://printkee.com/details/PRD-916424,404,False,,PASS locally,NOT DEPLOYED
+https://printkee.com/details/PRD-928301,404,False,,PASS locally,NOT DEPLOYED
+https://www.printkee.com/details/PRD-928301,404,False,,PASS locally,NOT DEPLOYED
+https://www.printkee.com/give-away-items-in-dubai,404,False,,PASS locally,NOT DEPLOYED

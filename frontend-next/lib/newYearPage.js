@@ -6,7 +6,10 @@ import { defaultSettings, resolvePageSections } from "../data/new-year-page-layo
 export async function getNewYearPage() {
   let settings = defaultSettings();
   let products = [];
-  const api = process.env.NEXT_PUBLIC_API_URL;
+  // Server rendering must use the private backend origin when configured.
+  const api = process.env.BACKEND_URL
+    ? `${process.env.BACKEND_URL.replace(/\/$/, "")}/api`
+    : process.env.NEXT_PUBLIC_API_URL;
   if (api) {
     try {
       const response = await fetch(`${api.replace(/\/$/, "")}/new-year-page`, {

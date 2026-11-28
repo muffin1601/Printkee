@@ -47,10 +47,12 @@ const organizationSchema = {
   contactPoint: [{ "@type": "ContactPoint", telephone: BUSINESS.phoneE164, contactType: "sales", areaServed: "IN", availableLanguage: ["English", "Hindi"] }],
 };
 
+// No SearchAction: Google retired the sitelinks search box (Nov 2024), and the
+// template URL (/search?q=...) is disallowed in robots.txt, which surfaced in Search
+// Console as "Blocked by robots.txt" for /search?q=%7Bsearch_term_string%7D.
 const websiteSchema = {
   "@context": "https://schema.org", "@type": "WebSite",
-  name: BUSINESS.name, url: SITE_URL,
-  potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/search?q={search_term_string}` }, "query-input": "required name=search_term_string" },
+  name: BUSINESS.name, url: `${SITE_URL}/`,
 };
 
 const extensionAttributeCleanup = `

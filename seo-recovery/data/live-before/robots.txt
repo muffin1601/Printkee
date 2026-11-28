@@ -1,0 +1,10 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /login
+Disallow: /search
+
+Host: https://printkee.com
+Sitemap: https://printkee.com/sitemap.xml
+Sitemap: https://printkee.com/sitemap-index.xml

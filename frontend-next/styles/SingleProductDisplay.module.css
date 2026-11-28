@@ -62,7 +62,7 @@
 /* Related */
 .related-products-section { border-top: 1px solid var(--border,#E5DCF5); padding: 2rem 0; }
 .related-title { color: var(--ink,#1A0A3D); font-size: clamp(1rem,2vw,1.2rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 1rem; }
-.related-product-card { background: #fff; border: 1px solid var(--border,#E5DCF5); border-radius: 2px; cursor: pointer; overflow: hidden; padding: 0; text-align: left; transition: border-color 0.15s ease, background 0.15s ease; width: 100%; }
+.related-product-card { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--border,#E5DCF5); border-radius: 2px; cursor: pointer; overflow: hidden; padding: 0; text-align: left; transition: border-color 0.15s ease, background 0.15s ease; width: 100%; }
 .related-product-card:hover { border-color: var(--green,#3D1C8A); background: var(--green-light,#EDE1FF); }
 .related-product-image { aspect-ratio: 4/3; display: block; object-fit: cover; width: 100%; }
 .related-product-card:hover .related-product-image { opacity: 0.9; }

@@ -21,8 +21,9 @@ export async function generateMetadata({ params }) {
 
   if (!hamper) return { title: "Hamper Not Found | Printkee" };
 
-  const title = `${hamper.name} | New Year 2027 Corporate Gifts`;
-  const description = `${hamper.description} Request a bulk corporate gifting quote and ask about available branding options.`;
+  // Per-kit title/description keep the two notebook, pen & bottle kits distinguishable to search engines.
+  const title = hamper.seoTitle || `${hamper.name} | New Year 2027 Corporate Gifts`;
+  const description = hamper.metaDescription || `${hamper.description} Request a bulk corporate gifting quote and ask about available branding options.`;
   const canonical = `${BASE}/new-year-2027/hampers/${hamper.slug}`;
 
   return {
@@ -56,7 +57,7 @@ export default async function DiwaliHamperPage({ params }) {
     "@type": "Product",
     name: hamper.name,
     description: hamper.description,
-    image: hamper.gallery || [hamper.image],
+    image: (hamper.gallery || [hamper.image]).map((src) => (src.startsWith("http") ? src : `${BASE}${src}`)),
     category: "Corporate Gifts",
     brand: { "@type": "Brand", name: "Printkee" },
     url: canonical,

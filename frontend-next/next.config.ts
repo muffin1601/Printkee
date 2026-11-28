@@ -2,13 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   async redirects() {
+    // www -> apex host canonicalisation is handled in proxy.js so that a www URL that
+    // is also a legacy path resolves in one redirect instead of two.
     return [
-      {
-        source: "/:path*", 
-        has: [{ type: "host", value: "www.printkee.com" }],
-        destination: "https://printkee.com/:path*",
-        permanent: true,
-      },
       {
         source: "/gurugram/corporate-gifts",
         destination: "/gurgaon/corporate-gifts",

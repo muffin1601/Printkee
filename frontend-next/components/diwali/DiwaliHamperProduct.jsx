@@ -80,7 +80,7 @@ export default function DiwaliHamperProduct({ hamper }) {
             </div>
 
             <p className={styles.note}>
-              A thoughtful choice for employee, client, and partner gifting. Custom branding and bulk quantities are available on request.
+              {hamper.note || "A thoughtful choice for employee, client, and partner gifting. Custom branding and bulk quantities are available on request."}
             </p>
           </div>
         </section>

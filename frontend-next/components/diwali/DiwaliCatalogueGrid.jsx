@@ -1,6 +1,7 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { isLocalUpload } from "../../utils/newYearImages";
 import styles from "../../styles/NewYear2027.module.css";
 
@@ -21,6 +22,12 @@ const CatalogueCard = ({ product, onEnquire }) => (
       <button type="button" className={styles.productCta} onClick={() => onEnquire(product)} aria-label={`Enquire Now about ${product.name}`}>
         Enquire Now
       </button>
+      {/* Kits with their own detail page (slug, no href) — same rule as app/(main)/new-year-2027/hampers/[slug] */}
+      {product.slug && !product.href && (
+        <Link href={`/new-year-2027/hampers/${product.slug}`} className={styles.productDetailLink}>
+          View kit details
+        </Link>
+      )}
     </div>
   </article>
 );

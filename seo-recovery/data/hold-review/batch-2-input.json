@@ -1,0 +1,242 @@
+[
+ {
+  "id": "694a4d011672b568808e387d",
+  "sku": "HAT-ONE-BERET",
+  "slug": "classic-wool-beret",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Database product name says Sports Hat while material and copy identify a wool beret. Photo shows a beige bucket hat; the record describes a wool beret."
+ },
+ {
+  "id": "694a4d011672b568808e3874",
+  "sku": "HAT-ONE-BOONIE",
+  "slug": "military-boonie-hat",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Photo shows a tan bucket hat without a visible chin strap; the record describes a boonie hat with strap."
+ },
+ {
+  "id": "694a4d011672b568808e3880",
+  "sku": "HAT-ONE-BUCKET",
+  "slug": "casual-cotton-bucket-hat",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Database product name is Formal Shirt while slug, image alt and descriptions identify a bucket hat. Photo shows a red wide-brim hat; record lists a cotton bucket hat in other colors and names it Formal Shirt."
+ },
+ {
+  "id": "694a4d011672b568808e387a",
+  "sku": "HAT-ONE-NEWERA",
+  "slug": "premium-fitted-cap",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Photo shows a pink bucket hat; the record describes a fitted wool-blend cap in other colors."
+ },
+ {
+  "id": "694a4d011672b568808e3877",
+  "sku": "HAT-ONE-PANAMA",
+  "slug": "panama-straw-hat",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Database product name says Cotton Hat while material and copy identify straw. Photo shows a blue bucket hat; the record describes a straw Panama hat."
+ },
+ {
+  "id": "694a4d041672b568808e3a31",
+  "sku": "KEYCHAIN-ACRYLIC-PRINTED",
+  "slug": "acrylic-printed-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows dark metal-shaped keychains; the record specifies multicolor acrylic."
+ },
+ {
+  "id": "694a4d041672b568808e3a40",
+  "sku": "KEYCHAIN-CARABINER",
+  "slug": "carabiner-metal-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows circular keychains without carabiner clips; the record describes a carabiner keychain."
+ },
+ {
+  "id": "694a4d041672b568808e3a2b",
+  "sku": "KEYCHAIN-LEATHER-PREMIUM",
+  "slug": "premium-leather-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows gray shaped keychains; the record specifies brown PU leather."
+ },
+ {
+  "id": "694a4d041672b568808e3a26",
+  "sku": "KEYCHAIN-METAL-CLASSIC",
+  "slug": "classic-metal-corporate-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows cork-strap keychains; the record specifies a silver metal keychain."
+ },
+ {
+  "id": "694a4d041672b568808e3a43",
+  "sku": "KEYCHAIN-NAME-CUSTOM",
+  "slug": "custom-name-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows metal keychains; the record specifies multicolor acrylic."
+ },
+ {
+  "id": "694a4d041672b568808e3a37",
+  "sku": "KEYCHAIN-ROUND-PRINT",
+  "slug": "round-printed-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows a metal ring keychain; the record specifies white acrylic."
+ },
+ {
+  "id": "694a4d041672b568808e3a3d",
+  "sku": "KEYCHAIN-WITH-LIGHT",
+  "slug": "led-light-keychain",
+  "category": "collection",
+  "subcategory": "keychains",
+  "hold": "Prior review hold: Photo shows a heart keychain without an apparent LED; the record describes an LED light keychain."
+ },
+ {
+  "id": "694a4d031672b568808e39ab",
+  "sku": "DOUBLE-LAYER-LANYARD",
+  "slug": "double-layer-printed-lanyard-id-card",
+  "category": "office-and-writing",
+  "subcategory": "lanyard-and-id-card",
+  "hold": "Prior review hold: Photo shows dark lanyards with light printing; the record specifies black and yellow."
+ },
+ {
+  "id": "694a4d031672b568808e39a4",
+  "sku": "ECO-LANYARD-ID",
+  "slug": "eco-friendly-lanyard-id-card",
+  "category": "office-and-writing",
+  "subcategory": "lanyard-and-id-card",
+  "hold": "Prior review hold: Description claims biodegradable ID card, but material attribute only verifies recycled polyester lanyard; verify card material. Photo shows red lanyards; the record specifies green recycled polyester."
+ },
+ {
+  "id": "694a4d031672b568808e399d",
+  "sku": "WOVEN-LANYARD-ID",
+  "slug": "woven-branded-lanyard-pvc-id-card",
+  "category": "office-and-writing",
+  "subcategory": "lanyard-and-id-card",
+  "hold": "Prior review hold: Photo shows black-and-white ID lanyards; the record specifies navy blue."
+ },
+ {
+  "id": "694a4d031672b568808e39b5",
+  "sku": "A5-PREMIUM-NOTEBOOK",
+  "slug": "a5-premium-hardcover-notebook",
+  "category": "office-and-writing",
+  "subcategory": "notebooks-and-diary-sets",
+  "hold": "Prior review hold: Photo shows blue and brown notebooks; the record specifies a black A5 notebook."
+ },
+ {
+  "id": "694a4d031672b568808e39d2",
+  "sku": "CORK-NOTEBOOK",
+  "slug": "eco-friendly-cork-notebook",
+  "category": "office-and-writing",
+  "subcategory": "notebooks-and-diary-sets",
+  "hold": "Prior review hold: Photo shows a blue notebook; the record specifies brown cork cover."
+ },
+ {
+  "id": "694a4d031672b568808e397c",
+  "sku": "STYLUS-PEN-PRO",
+  "slug": "dual-stylus-ball-pen",
+  "category": "office-and-writing",
+  "subcategory": "pen-and-writing-set",
+  "hold": "Prior review hold: Photo shows wood-toned pens; the record specifies a silver metal stylus pen."
+ },
+ {
+  "id": "694a4d031672b568808e3964",
+  "sku": "WRITING-SET-DELUXE",
+  "slug": "deluxe-pen-writing-set",
+  "category": "office-and-writing",
+  "subcategory": "pen-and-writing-set",
+  "hold": "Prior review hold: Photo shows assorted pens, not the described pen-and-notepad writing set."
+ },
+ {
+  "id": "694a4cff1672b568808e375d",
+  "sku": "A2411-Fiskar Plus",
+  "slug": "personalized-polo-t-shirts",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Visible copy says white; colour field says blue"
+ },
+ {
+  "id": "694a4cff1672b568808e3798",
+  "sku": "POLO-M-MAROON",
+  "slug": "corporate-polo-t-shirts",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Prior review hold: Database description is incomplete; confirm the pictured polo and embroidery availability."
+ },
+ {
+  "id": "694a4cff1672b568808e37bb",
+  "sku": "POLO-M-OLIVE",
+  "slug": "promotional-sports-t-shirts",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Prior review hold: Product name says sports T-shirts; description says polo; verify product style and fabric claim."
+ },
+ {
+  "id": "694a4cff1672b568808e37a6",
+  "sku": "POLO-M-ORANGE",
+  "slug": "custom-t-shirt-printing",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Prior review hold: Product name/slug describe printing, while copy and image describe an orange polo product; verify page identity."
+ },
+ {
+  "id": "694a4cff1672b568808e37b4",
+  "sku": "POLO-M-PINK",
+  "slug": "promotional-cotton-t-shirts",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Prior review hold: Product name says cotton T-shirts; material says cotton blend; verify composition."
+ },
+ {
+  "id": "694a4cff1672b568808e37ad",
+  "sku": "POLO-M-PURPLE",
+  "slug": "logo-t-shirts",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Prior review hold: Product name suggests logo T-shirts, while source copy and image describe a purple polo; verify page identity."
+ },
+ {
+  "id": "694a4cff1672b568808e379f",
+  "sku": "POLO-M-SKYBLUE",
+  "slug": "t-shirt-printing",
+  "category": "apparel-and-accessories",
+  "subcategory": "polo-t-shirts",
+  "hold": "Prior review hold: Product name/slug describe printing, while image alt and copy describe a sky-blue polo product; verify page identity."
+ },
+ {
+  "id": "694a4d061672b568808e3b65",
+  "sku": "POWERBANK-MINI-POCKET",
+  "slug": "mini-pocket-power-bank-5000mah",
+  "category": "technology-accessories",
+  "subcategory": "power-banks",
+  "hold": "Prior review hold: Photo shows a brown power bank; the record specifies blue."
+ },
+ {
+  "id": "694a4d061672b568808e3b6d",
+  "sku": "POWERBANK-WIRELESS-QI",
+  "slug": "wireless-charging-power-bank-10000mah",
+  "category": "technology-accessories",
+  "subcategory": "power-banks",
+  "hold": "Prior review hold: Photo shows an olive power bank with built-in cables; the record specifies black and Qi wireless charging is not visually confirmed."
+ },
+ {
+  "id": "694a4d041672b568808e3a0f",
+  "sku": "DESK-CLOCK-MODERN",
+  "slug": "modern-promotional-desk-clock",
+  "category": "collection",
+  "subcategory": "promotional-clocks",
+  "hold": "Prior review hold: Photo shows a round wall clock; the record describes a small desk clock."
+ },
+ {
+  "id": "694a4d041672b568808e3a19",
+  "sku": "DIGITAL-CLOCK-PROMO",
+  "slug": "digital-led-desk-clock",
+  "category": "collection",
+  "subcategory": "promotional-clocks",
+  "hold": "Prior review hold: Photo shows an analog wall clock; the record describes a digital LED desk clock."
+ }
+]

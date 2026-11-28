@@ -1,0 +1,1882 @@
+[
+ {
+  "file": "backend-next\\data\\products\\aprons.js",
+  "oldSlug": "kitchen-apron",
+  "sku": "APRON-KITCHEN",
+  "name": "Kitchen Apron",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/aprons/kitchen-apron"
+ },
+ {
+  "file": "backend-next\\data\\products\\aprons.js",
+  "oldSlug": "canvas-apron",
+  "sku": "APRON-CANVAS",
+  "name": "Canvas Apron",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/aprons/canvas-apron"
+ },
+ {
+  "file": "backend-next\\data\\products\\aprons.js",
+  "oldSlug": "bib-apron",
+  "sku": "APRON-BIB",
+  "name": "Bib Apron",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/aprons/bib-apron"
+ },
+ {
+  "file": "backend-next\\data\\products\\aprons.js",
+  "oldSlug": "waist-apron",
+  "sku": "APRON-WAIST",
+  "name": "Waist Apron",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/aprons/waist-apron"
+ },
+ {
+  "file": "backend-next\\data\\products\\aprons.js",
+  "oldSlug": "custom-printed-apron",
+  "sku": "APRON-CUSTOM",
+  "name": "Custom Printed Apron",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/aprons/custom-printed-apron"
+ },
+ {
+  "file": "backend-next\\data\\products\\aprons.js",
+  "oldSlug": "disposable-apron",
+  "sku": "APRON-DISPOSABLE",
+  "name": "Disposable Apron",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/aprons/disposable-apron"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\duffleBags.js",
+  "oldSlug": "classic-sports-duffle-bag",
+  "sku": "DUFFLE-BAG-SPORT",
+  "name": "Classic Sports Duffle Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/duffle-bags/classic-sports-duffle-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\duffleBags.js",
+  "oldSlug": "travel-and-gym-duffle-bag",
+  "sku": "DUFFLE-BAG-TRAVEL",
+  "name": "Travel & Gym Duffle Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/duffle-bags/travel-and-gym-duffle-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\duffleBags.js",
+  "oldSlug": "premium-leatherette-duffle-bag",
+  "sku": "DUFFLE-BAG-PREMIUM",
+  "name": "Premium Leatherette Duffle Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/duffle-bags/premium-leatherette-duffle-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\duffleBags.js",
+  "oldSlug": "weekender-travel-duffle-bag",
+  "sku": "DUFFLE-BAG-WEEKENDER",
+  "name": "Weekender Travel Duffle Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/duffle-bags/weekender-travel-duffle-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\foldableBags.js",
+  "oldSlug": "compact-foldable-shopping-bag",
+  "sku": "FOLD-BAG-COMPACT",
+  "name": "Compact Foldable Shopping Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/foldable-bags/compact-foldable-shopping-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\foldableBags.js",
+  "oldSlug": "zipper-foldable-tote-bag",
+  "sku": "FOLD-BAG-ZIP",
+  "name": "Zipper Foldable Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/foldable-bags/zipper-foldable-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\foldableBags.js",
+  "oldSlug": "premium-foldable-travel-bag",
+  "sku": "FOLD-BAG-PREMIUM",
+  "name": "Premium Foldable Travel Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/foldable-bags/premium-foldable-travel-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\promotionalBackpacks.js",
+  "oldSlug": "classic-corporate-office-backpack",
+  "sku": "OFFICE-BAG-CLASSIC",
+  "name": "Classic Corporate Office Backpack",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/backpacks/classic-corporate-office-backpack"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\promotionalBackpacks.js",
+  "oldSlug": "professional-laptop-backpack",
+  "sku": "LAPTOP-BAG-PRO",
+  "name": "Professional Laptop Backpack",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/backpacks/professional-laptop-backpack"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\promotionalBackpacks.js",
+  "oldSlug": "economy-corporate-backpack",
+  "sku": "BUDGET-BAG-ECONOMY",
+  "name": "Economy Corporate Backpack",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/backpacks/economy-corporate-backpack"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\promotionalBackpacks.js",
+  "oldSlug": "travel-outdoor-promotional-backpack",
+  "sku": "TRAVEL-BAG-COMFORT",
+  "name": "Travel & Outdoor Backpack",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/backpacks/travel-outdoor-promotional-backpack"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\promotionalBackpacks.js",
+  "oldSlug": "anti-theft-laptop-backpack",
+  "sku": "ANTITHEFT-BAG-PRO",
+  "name": "Anti-Theft Laptop Backpack",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/backpacks/anti-theft-laptop-backpack"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\promotionalBackpacks.js",
+  "oldSlug": "premium-executive-backpack",
+  "sku": "PREMIUM-BAG-EXECUTIVE",
+  "name": "Premium Executive Backpack",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/backpacks/premium-executive-backpack"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\toteBags.js",
+  "oldSlug": "premium-cotton-tote-bag",
+  "sku": "TOTE-COTTON-PREMIUM",
+  "name": "Premium Cotton Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/tote-bags/premium-cotton-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\toteBags.js",
+  "oldSlug": "natural-jute-tote-bag",
+  "sku": "TOTE-JUTE-NATURAL",
+  "name": "Natural Jute Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/tote-bags/natural-jute-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\toteBags.js",
+  "oldSlug": "premium-canvas-tote-bag",
+  "sku": "TOTE-CANVAS-PREMIUM",
+  "name": "Premium Canvas Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/tote-bags/premium-canvas-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\toteBags.js",
+  "oldSlug": "foldable-tote-bag",
+  "sku": "TOTE-FOLDABLE",
+  "name": "Foldable Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/tote-bags/foldable-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\toteBags.js",
+  "oldSlug": "printed-jute-tote-bag",
+  "sku": "TOTE-JUTE-PRINTED",
+  "name": "Printed Jute Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/tote-bags/printed-jute-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\bags\\toteBags.js",
+  "oldSlug": "executive-canvas-tote-bag",
+  "sku": "TOTE-CANVAS-EXECUTIVE",
+  "name": "Executive Canvas Tote Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/bags-and-travel/tote-bags/executive-canvas-tote-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-black-baseball-cap",
+  "sku": "CAP-BLACK",
+  "name": "Classic Black Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-black-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-light-grey-baseball-cap",
+  "sku": "CAP-LIGHT-GREY",
+  "name": "Classic Light Grey Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-light-grey-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-navy-baseball-cap",
+  "sku": "CAP-NAVY",
+  "name": "Classic Navy Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-navy-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-white-baseball-cap",
+  "sku": "CAP-WHITE",
+  "name": "Classic White Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-white-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-grey-baseball-cap",
+  "sku": "CAP-GREY",
+  "name": "Classic Grey Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-grey-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-green-baseball-cap",
+  "sku": "CAP-GREEN",
+  "name": "Classic Green Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-green-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-yellow-baseball-cap",
+  "sku": "CAP-YELLOW",
+  "name": "Classic Yellow Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-yellow-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-maroon-baseball-cap",
+  "sku": "CAP-MAROON",
+  "name": "Classic Maroon Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-maroon-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-orange-baseball-cap",
+  "sku": "CAP-ORANGE",
+  "name": "Classic Orange Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-orange-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-pink-baseball-cap",
+  "sku": "CAP-PINK",
+  "name": "Classic Pink Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-pink-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\caps.js",
+  "oldSlug": "classic-cream-baseball-cap",
+  "sku": "CAP-CREAM",
+  "name": "Classic Cream Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/caps/classic-cream-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "classic-metal-corporate-keychain",
+  "sku": "KEYCHAIN-METAL-CLASSIC",
+  "name": "Classic Metal Corporate Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/classic-metal-corporate-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "premium-leather-keychain",
+  "sku": "KEYCHAIN-LEATHER-PREMIUM",
+  "name": "Premium Leather Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/premium-leather-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "metal-ring-keychain",
+  "sku": "KEYCHAIN-RING-METAL",
+  "name": "Metal Ring Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/metal-ring-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "acrylic-printed-keychain",
+  "sku": "KEYCHAIN-ACRYLIC-PRINTED",
+  "name": "Acrylic Printed Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/acrylic-printed-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "rectangle-metal-keychain",
+  "sku": "KEYCHAIN-RECT-METAL",
+  "name": "Rectangle Metal Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/rectangle-metal-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "round-printed-keychain",
+  "sku": "KEYCHAIN-ROUND-PRINT",
+  "name": "Round Printed Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/round-printed-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "eco-friendly-bamboo-keychain",
+  "sku": "KEYCHAIN-BAMBOO-ECO",
+  "name": "Eco-Friendly Bamboo Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/eco-friendly-bamboo-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "led-light-keychain",
+  "sku": "KEYCHAIN-WITH-LIGHT",
+  "name": "LED Light Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/led-light-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "carabiner-metal-keychain",
+  "sku": "KEYCHAIN-CARABINER",
+  "name": "Carabiner Metal Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/carabiner-metal-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\keychains.js",
+  "oldSlug": "custom-name-keychain",
+  "sku": "KEYCHAIN-NAME-CUSTOM",
+  "name": "Custom Name Keychain",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/keychains/custom-name-keychain"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\promotionalClocks.js",
+  "oldSlug": "classic-round-promotional-wall-clock",
+  "sku": "WALL-CLOCK-CLASSIC",
+  "name": "Classic Round Wall Clock",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/promotional-clocks/classic-round-promotional-wall-clock"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\promotionalClocks.js",
+  "oldSlug": "square-promotional-wall-clock",
+  "sku": "SQUARE-CLOCK-PROMO",
+  "name": "Square Promotional Wall Clock",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/promotional-clocks/square-promotional-wall-clock"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\promotionalClocks.js",
+  "oldSlug": "modern-promotional-desk-clock",
+  "sku": "DESK-CLOCK-MODERN",
+  "name": "Modern Desk Clock",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/promotional-clocks/modern-promotional-desk-clock"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\promotionalClocks.js",
+  "oldSlug": "premium-metal-wall-clock",
+  "sku": "METAL-CLOCK-PREMIUM",
+  "name": "Premium Metal Wall Clock",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/promotional-clocks/premium-metal-wall-clock"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\promotionalClocks.js",
+  "oldSlug": "digital-led-desk-clock",
+  "sku": "DIGITAL-CLOCK-PROMO",
+  "name": "Digital LED Desk Clock",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/promotional-clocks/digital-led-desk-clock"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\promotionalClocks.js",
+  "oldSlug": "wooden-finish-promotional-clock",
+  "sku": "WOODEN-CLOCK-PREMIUM",
+  "name": "Wooden Finish Promotional Clock",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/promotional-clocks/wooden-finish-promotional-clock"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\welcomeKits.js",
+  "oldSlug": "premium-corporate-welcome-kit",
+  "sku": "WELCOME-KIT-PREMIUM",
+  "name": "Premium Corporate Welcome Kit",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/welcome-kits/premium-corporate-welcome-kit"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\welcomeKits.js",
+  "oldSlug": "essential-employee-welcome-kit",
+  "sku": "WELCOME-KIT-ESSENTIAL",
+  "name": "Essential Employee Welcome Kit",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/welcome-kits/essential-employee-welcome-kit"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\welcomeKits.js",
+  "oldSlug": "basic-corporate-welcome-kit",
+  "sku": "WELCOME-KIT-BASIC",
+  "name": "Basic Corporate Welcome Kit",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/welcome-kits/basic-corporate-welcome-kit"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\welcomeKits.js",
+  "oldSlug": "executive-employee-welcome-kit",
+  "sku": "WELCOME-KIT-EXECUTIVE",
+  "name": "Executive Employee Welcome Kit",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/welcome-kits/executive-employee-welcome-kit"
+ },
+ {
+  "file": "backend-next\\data\\products\\collection\\welcomeKits.js",
+  "oldSlug": "eco-friendly-welcome-kit",
+  "sku": "WELCOME-KIT-ECO",
+  "name": "Eco-Friendly Welcome Kit",
+  "status": "SAME_SLUG",
+  "currentPath": "/collection/welcome-kits/eco-friendly-welcome-kit"
+ },
+ {
+  "file": "backend-next\\data\\products\\corporateShirts.js",
+  "oldSlug": "black-corporate-shirt",
+  "sku": "SHIRT-M-BLACK",
+  "name": "Black Corporate Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/corporate-shirts/black-corporate-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\corporateShirts.js",
+  "oldSlug": "white-corporate-shirt",
+  "sku": "SHIRT-M-WHITE",
+  "name": "White Corporate Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/corporate-shirts/white-corporate-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\corporateShirts.js",
+  "oldSlug": "purple-corporate-shirt",
+  "sku": "SHIRT-M-PURPLE",
+  "name": "Purple Corporate Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/corporate-shirts/purple-corporate-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\corporateShirts.js",
+  "oldSlug": "navy-corporate-shirt",
+  "sku": "SHIRT-M-NAVY",
+  "name": "Navy Corporate Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/corporate-shirts/navy-corporate-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\bambooBottles.js",
+  "oldSlug": "premium-bamboo-sipper-bottle",
+  "sku": "BAMBOO-BOTTLE-750ML",
+  "name": "Premium Bamboo Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/bamboo-bottle/premium-bamboo-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\bambooBottles.js",
+  "oldSlug": "bamboo-thermo-sipper-bottle",
+  "sku": "BAMBOO-THERMO-500ML",
+  "name": "Bamboo Thermo Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/bamboo-bottle/bamboo-thermo-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\bambooBottles.js",
+  "oldSlug": "bamboo-sports-sipper-bottle",
+  "sku": "BAMBOO-SPORT-750ML",
+  "name": "Bamboo Sports Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/bamboo-bottle/bamboo-sports-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\bambooBottles.js",
+  "oldSlug": "bamboo-tea-infuser-bottle",
+  "sku": "BAMBOO-TEA-FLASK",
+  "name": "Bamboo Tea Infuser Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/bamboo-bottle/bamboo-tea-infuser-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\bambooBottles.js",
+  "oldSlug": "classic-eco-friendly-bamboo-bottle",
+  "sku": "BAMBOO-BOTTLE-CLASSIC",
+  "name": "Classic Eco-Friendly Bamboo Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/bamboo-bottle/classic-eco-friendly-bamboo-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\ceramicMugs.js",
+  "oldSlug": "classic-ceramic-coffee-mug-2",
+  "sku": "CERAMIC-MUG-CLASSIC",
+  "name": "Classic Ceramic Coffee Mug",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/ceramic-mug/classic-ceramic-coffee-mug-2"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\ceramicMugs.js",
+  "oldSlug": "matte-finish-ceramic-mug",
+  "sku": "CERAMIC-MUG-MATTE",
+  "name": "Matte Finish Ceramic Mug",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/ceramic-mug/matte-finish-ceramic-mug"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\ceramicMugs.js",
+  "oldSlug": "color-inside-ceramic-mug",
+  "sku": "CERAMIC-MUG-COLOUR-INSIDE",
+  "name": "Color Inside Ceramic Mug",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/ceramic-mug/color-inside-ceramic-mug"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\ceramicMugs.js",
+  "oldSlug": "magic-color-changing-ceramic-mug",
+  "sku": "CERAMIC-MUG-MAGIC",
+  "name": "Magic Color Changing Mug",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\coffeeMugs.js",
+  "oldSlug": "classic-ceramic-coffee-mug",
+  "sku": "MUG-CERAMIC-CLASSIC",
+  "name": "Classic Ceramic Coffee Mug",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\coffeeMugs.js",
+  "oldSlug": "matte-black-corporate-mug",
+  "sku": "MUG-MATTE-BLACK",
+  "name": "Matte Black Corporate Mug",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/coffee-mug/matte-black-corporate-mug"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\coffeeMugs.js",
+  "oldSlug": "insulated-travel-coffee-mug",
+  "sku": "MUG-TRAVEL-STEEL",
+  "name": "Insulated Travel Coffee Mug",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\coffeeMugs.js",
+  "oldSlug": "dual-tone-color-inside-mug",
+  "sku": "MUG-COLOR-INSIDE",
+  "name": "Dual Tone Color Inside Mug",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\coffeeMugs.js",
+  "oldSlug": "premium-corporate-gift-mug",
+  "sku": "MUG-PREMIUM-GIFT",
+  "name": "Premium Corporate Gift Mug",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\sipperBottles.js",
+  "oldSlug": "premium-stainless-steel-sipper-bottle",
+  "sku": "SIPPER-STEEL-PREMIUM",
+  "name": "Premium Stainless Steel Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/sipper/premium-stainless-steel-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\sipperBottles.js",
+  "oldSlug": "double-wall-insulated-sipper-bottle",
+  "sku": "SIPPER-INSULATED",
+  "name": "Double Wall Insulated Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/sipper/double-wall-insulated-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\sipperBottles.js",
+  "oldSlug": "sporty-plastic-sipper-bottle",
+  "sku": "SIPPER-SPORT",
+  "name": "Sporty Plastic Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/sipper/sporty-plastic-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\sipperBottles.js",
+  "oldSlug": "fruit-infuser-sipper-bottle",
+  "sku": "SIPPER-FRUIT-INFUSER",
+  "name": "Fruit Infuser Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/sipper/fruit-infuser-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\sipperBottles.js",
+  "oldSlug": "classic-metal-sipper-bottle",
+  "sku": "SIPPER-METAL-CLASSIC",
+  "name": "Classic Metal Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/sipper/classic-metal-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\drinkware\\sipperBottles.js",
+  "oldSlug": "thermos-style-vacuum-sipper-bottle",
+  "sku": "SIPPER-THERMOS",
+  "name": "Thermos Style Vacuum Sipper Bottle",
+  "status": "SAME_SLUG",
+  "currentPath": "/drink-ware/sipper/thermos-style-vacuum-sipper-bottle"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkBagWalletProducts.js",
+  "oldSlug": "cork-clip-card-holder",
+  "sku": "CORK-CLIP-001",
+  "name": "Cork Clip Card Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-laptop-bag-and-wallet/cork-clip-card-holder"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkBagWalletProducts.js",
+  "oldSlug": "cork-wallet-for-men",
+  "sku": "CORK-WALLET-001",
+  "name": "Cork Wallet for Men",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-laptop-bag-and-wallet/cork-wallet-for-men"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkBagWalletProducts.js",
+  "oldSlug": "cork-passport-holder",
+  "sku": "CORK-PASSPORT-001",
+  "name": "Cork Passport Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-laptop-bag-and-wallet/cork-passport-holder"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkBagWalletProducts.js",
+  "oldSlug": "cork-laptop-bag",
+  "sku": "CORK-LAPTOP-001",
+  "name": "Cork Laptop Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-laptop-bag-and-wallet/cork-laptop-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCoasterProducts.js",
+  "oldSlug": "4-piece-cork-coasters",
+  "sku": "CORK-CO-4PC",
+  "name": "4 Piece Cork Coasters",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-coaster/4-piece-cork-coasters"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCoasterProducts.js",
+  "oldSlug": "large-grain-cork-coasters",
+  "sku": "CORK-CO-LG",
+  "name": "Large Grain Cork Coasters",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-coaster/large-grain-cork-coasters"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCoasterProducts.js",
+  "oldSlug": "natural-cork-coasters",
+  "sku": "CORK-CO-NAT",
+  "name": "Natural Cork Coasters",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-coaster/natural-cork-coasters"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCoasterProducts.js",
+  "oldSlug": "square-brige-cork-coasters",
+  "sku": "CORK-CO-SQBR",
+  "name": "Square Brige Cork Coasters",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-coaster/square-brige-cork-coasters"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCorporateGiftingComboProducts.js",
+  "oldSlug": "corporate-cork-gift-combo-a",
+  "sku": "CORK-GC-001",
+  "name": "Corporate Cork Gift Combo A",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-a"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCorporateGiftingComboProducts.js",
+  "oldSlug": "corporate-cork-gift-combo-b",
+  "sku": "CORK-GC-002",
+  "name": "Corporate Cork Gift Combo B",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-b"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCorporateGiftingComboProducts.js",
+  "oldSlug": "corporate-cork-gift-combo-c",
+  "sku": "CORK-GC-003",
+  "name": "Corporate Cork Gift Combo C",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-c"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkCorporateGiftingComboProducts.js",
+  "oldSlug": "corporate-cork-gift-combo-d",
+  "sku": "CORK-GC-004",
+  "name": "Corporate Cork Gift Combo D",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-d"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkDeskProducts.js",
+  "oldSlug": "cork-fabric-diary",
+  "sku": "CORK-DIARY-001",
+  "name": "Cork Fabric Diary",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-desk-top-accessories/cork-fabric-diary"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkDeskProducts.js",
+  "oldSlug": "cork-desktop-calendar",
+  "sku": "CORK-CAL-001",
+  "name": "Cork Desktop Calendar",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-desk-top-accessories/cork-desktop-calendar"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkDeskProducts.js",
+  "oldSlug": "cork-pen-pencil-holder",
+  "sku": "CORK-PEN-001",
+  "name": "Cork Pen Pencil Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-desk-top-accessories/cork-pen-pencil-holder"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkDeskProducts.js",
+  "oldSlug": "cork-round-style-pen-holder",
+  "sku": "CORK-PEN-002",
+  "name": "Cork Round Style Pen Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-desk-top-accessories/cork-round-style-pen-holder"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkGiftBoxProducts.js",
+  "oldSlug": "cork-gift-boxes",
+  "sku": "CORK-GB-001",
+  "name": "Cork Gift Boxes",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-gift-boxes/cork-gift-boxes"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkGiftBoxProducts.js",
+  "oldSlug": "cork-gift-box",
+  "sku": "CORK-GB-002",
+  "name": "Cork Gift Box",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-gift-boxes/cork-gift-box"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkGiftBoxProducts.js",
+  "oldSlug": "cork-wine-boxes",
+  "sku": "CORK-WINE-001",
+  "name": "Cork Wine Boxes",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-gift-boxes/cork-wine-boxes"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkGiftBoxProducts.js",
+  "oldSlug": "cork-wine-gift-box",
+  "sku": "CORK-WINE-002",
+  "name": "Cork Wine Gift Box",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-gift-boxes/cork-wine-gift-box"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkHorecaProducts.js",
+  "oldSlug": "round-shape-cork-ice-storage-box",
+  "sku": "CORK-HORE-ICEBOX",
+  "name": "Round Shape Cork Ice Storage Box",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-horeca-range/round-shape-cork-ice-storage-box"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkHorecaProducts.js",
+  "oldSlug": "cork-juice-dispenser",
+  "sku": "CORK-HORE-JUICE",
+  "name": "Cork Juice Dispenser",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-horeca-range/cork-juice-dispenser"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkHorecaProducts.js",
+  "oldSlug": "cork-credit-card-holder",
+  "sku": "CORK-HORE-CCARD",
+  "name": "Cork Credit Card Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-horeca-range/cork-credit-card-holder"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkHorecaProducts.js",
+  "oldSlug": "cork-dessert-display-tray-with-glass",
+  "sku": "CORK-HORE-DESSERT",
+  "name": "Cork Dessert Display Tray with Glass",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-horeca-range/cork-dessert-display-tray-with-glass"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkLightingProducts.js",
+  "oldSlug": "cork-decorative-table-lamp",
+  "sku": "CORK-LT-TABLE",
+  "name": "Cork Decorative Table Lamp",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-lighting/cork-decorative-table-lamp"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkLightingProducts.js",
+  "oldSlug": "square-shaped-cork-table-lamp",
+  "sku": "CORK-LT-SQUARE",
+  "name": "Square Shaped Cork Table Lamp",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-lighting/square-shaped-cork-table-lamp"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkLightingProducts.js",
+  "oldSlug": "tall-cork-table-lamp",
+  "sku": "CORK-LT-TALL",
+  "name": "Tall Cork Table Lamp",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-lighting/tall-cork-table-lamp"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkLightingProducts.js",
+  "oldSlug": "cork-hanging-lamp",
+  "sku": "CORK-LT-HANGING",
+  "name": "Cork Hanging Lamp",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-premium-lighting/cork-hanging-lamp"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkPlantDecorateProducts.js",
+  "oldSlug": "cork-multicolored-planter",
+  "sku": "CORK-PL-MULTI",
+  "name": "Cork Multicolored Planter",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-plant-decorate/cork-multicolored-planter"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkPlantDecorateProducts.js",
+  "oldSlug": "cork-round-planter",
+  "sku": "CORK-PL-ROUND",
+  "name": "Cork Round Planter",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-plant-decorate/cork-round-planter"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkPlantDecorateProducts.js",
+  "oldSlug": "choco-chip-cork-planter",
+  "sku": "CORK-PL-CHOC",
+  "name": "Choco Chip Cork Planter",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-plant-decorate/choco-chip-cork-planter"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkPlantDecorateProducts.js",
+  "oldSlug": "aqua-cork-planter",
+  "sku": "CORK-PL-AQUA",
+  "name": "Aqua Cork Planter",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-plant-decorate/aqua-cork-planter"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkServingDecorateProducts.js",
+  "oldSlug": "cork-dining-table-mat",
+  "sku": "CORK-SD-TABLEMAT",
+  "name": "Cork Dining Table Mat",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-serving-decorate/cork-dining-table-mat"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkServingDecorateProducts.js",
+  "oldSlug": "cork-serving-tray",
+  "sku": "CORK-SD-TRAY",
+  "name": "Cork Serving Tray",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-serving-decorate/cork-serving-tray"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkServingDecorateProducts.js",
+  "oldSlug": "olive-cork-table-mat",
+  "sku": "CORK-SD-OLIVE",
+  "name": "Olive Cork Table Mat",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-serving-decorate/olive-cork-table-mat"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkServingDecorateProducts.js",
+  "oldSlug": "natural-cork-table-mat",
+  "sku": "CORK-SD-NATURAL",
+  "name": "Natural Cork Table Mat",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-serving-decorate/natural-cork-table-mat"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkSheetProducts.js",
+  "oldSlug": "1mm-medium-grain-cork-sheet",
+  "sku": "CORK-MG-1MM",
+  "name": "1 mm Medium Grain Cork Sheet",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-sheet/1mm-medium-grain-cork-sheet"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkSheetProducts.js",
+  "oldSlug": "2mm-medium-grain-cork-sheet",
+  "sku": "CORK-MG-2MM",
+  "name": "2 mm Medium Grain Cork Sheet",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-sheet/2mm-medium-grain-cork-sheet"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkSheetProducts.js",
+  "oldSlug": "3mm-medium-grain-cork-sheet",
+  "sku": "CORK-MG-3MM",
+  "name": "3 mm Medium Grain Cork Sheet",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-sheet/3mm-medium-grain-cork-sheet"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkSheetProducts.js",
+  "oldSlug": "4mm-medium-grain-cork-sheet",
+  "sku": "CORK-MG-4MM",
+  "name": "4 mm Medium Grain Cork Sheet",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-sheet/4mm-medium-grain-cork-sheet"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkYogaProducts.js",
+  "oldSlug": "yoga-mat-cork-fabric-eva",
+  "sku": "CORK-YG-EVA",
+  "name": "Yoga Mat Cork Fabric with EVA",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-yoga-accessories/yoga-mat-cork-fabric-eva"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkYogaProducts.js",
+  "oldSlug": "cork-fabric-yoga-mat-latex",
+  "sku": "CORK-YG-LATEX",
+  "name": "Cork Fabric Yoga Mat with Latex",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-yoga-accessories/cork-fabric-yoga-mat-latex"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkYogaProducts.js",
+  "oldSlug": "fully-rubberized-3mm-yoga-mat",
+  "sku": "CORK-YG-RUB3MM",
+  "name": "Fully Rubberized 3 mm Yoga Mat",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-yoga-accessories/fully-rubberized-3mm-yoga-mat"
+ },
+ {
+  "file": "backend-next\\data\\products\\ecoproducts\\corkYogaProducts.js",
+  "oldSlug": "cork-rubberized-yoga-mat-latex",
+  "sku": "CORK-YG-RUB-LATEX",
+  "name": "Cork Rubberized Yoga Mat with Latex",
+  "status": "SAME_SLUG",
+  "currentPath": "/eco-products/cork-yoga-accessories/cork-rubberized-yoga-mat-latex"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "reversible-bucket-hat",
+  "sku": "HAT-BUCKET-REV",
+  "name": "Reversible Bucket Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/reversible-bucket-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "classic-baseball-cap",
+  "sku": "HAT-ONE-BASEBALL",
+  "name": "Classic Baseball Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/classic-baseball-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "mesh-back-trucker-hat",
+  "sku": "HAT-ONE-TRUCKER",
+  "name": "Mesh Back Trucker Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/mesh-back-trucker-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "knit-beanie-winter-hat",
+  "sku": "HAT-ONE-BEANIE",
+  "name": "Knit Beanie Winter Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/knit-beanie-winter-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "sports-visor-cap",
+  "sku": "HAT-ONE-VISOR",
+  "name": "Sports Visor Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/sports-visor-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "classic-fedora-hat",
+  "sku": "HAT-ONE-FEDORA",
+  "name": "Classic Fedora Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/classic-fedora-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "military-boonie-hat",
+  "sku": "HAT-ONE-BOONIE",
+  "name": "Military Boonie Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/military-boonie-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "panama-straw-hat",
+  "sku": "HAT-ONE-PANAMA",
+  "name": "Panama Straw Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/panama-straw-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "premium-fitted-cap",
+  "sku": "HAT-ONE-NEWERA",
+  "name": "Premium Fitted Cap",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/premium-fitted-cap"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "classic-wool-beret",
+  "sku": "HAT-ONE-BERET",
+  "name": "Classic Wool Beret",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/classic-wool-beret"
+ },
+ {
+  "file": "backend-next\\data\\products\\hats.js",
+  "oldSlug": "casual-cotton-bucket-hat",
+  "sku": "HAT-ONE-BUCKET",
+  "name": "Casual Cotton Bucket Hat",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/hats/casual-cotton-bucket-hat"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\filefolder.js",
+  "oldSlug": "a4-professional-document-file",
+  "sku": "A4-PRO-FILE",
+  "name": "A4 Professional Document File",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/file-and-folder/a4-professional-document-file"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\filefolder.js",
+  "oldSlug": "expandable-accordion-file-folder",
+  "sku": "EXPAND-FOLDER",
+  "name": "Expandable Accordion File Folder",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/file-and-folder/expandable-accordion-file-folder"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\filefolder.js",
+  "oldSlug": "leather-executive-file-folder",
+  "sku": "LEATHER-FILE",
+  "name": "Leather Executive File Folder",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/file-and-folder/leather-executive-file-folder"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\filefolder.js",
+  "oldSlug": "plastic-a4-clip-file",
+  "sku": "CLIP-FILE",
+  "name": "Plastic A4 Clip File",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/file-and-folder/plastic-a4-clip-file"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\filefolder.js",
+  "oldSlug": "mesh-zipper-document-bag",
+  "sku": "MESH-DOCUMENT",
+  "name": "Mesh Zipper Document Bag",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/file-and-folder/mesh-zipper-document-bag"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\filefolder.js",
+  "oldSlug": "a4-file-storage-box",
+  "sku": "FILE-STORAGE-BOX",
+  "name": "A4 File Storage Box",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/file-and-folder/a4-file-storage-box"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\lanyardsWithIDCards.js",
+  "oldSlug": "premium-polyester-lanyard-id-card",
+  "sku": "POLY-LANYARD-ID",
+  "name": "Premium Polyester Lanyard with ID Card Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/lanyard-and-id-card/premium-polyester-lanyard-id-card"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\lanyardsWithIDCards.js",
+  "oldSlug": "satin-lanyard-transparent-id-card",
+  "sku": "SATIN-LANYARD-ID",
+  "name": "Satin Lanyard with Transparent ID Card Holder",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/lanyard-and-id-card/satin-lanyard-transparent-id-card"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\lanyardsWithIDCards.js",
+  "oldSlug": "tubular-lanyard-printed-id-card",
+  "sku": "TUBULAR-LANYARD-ID",
+  "name": "Tubular Lanyard with Printed ID Card",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/lanyard-and-id-card/tubular-lanyard-printed-id-card"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\lanyardsWithIDCards.js",
+  "oldSlug": "woven-branded-lanyard-pvc-id-card",
+  "sku": "WOVEN-LANYARD-ID",
+  "name": "Woven Branded Lanyard with PVC ID Card",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/lanyard-and-id-card/woven-branded-lanyard-pvc-id-card"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\lanyardsWithIDCards.js",
+  "oldSlug": "eco-friendly-lanyard-id-card",
+  "sku": "ECO-LANYARD-ID",
+  "name": "Eco-Friendly Lanyard with Biodegradable ID Card",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/lanyard-and-id-card/eco-friendly-lanyard-id-card"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\lanyardsWithIDCards.js",
+  "oldSlug": "double-layer-printed-lanyard-id-card",
+  "sku": "DOUBLE-LAYER-LANYARD",
+  "name": "Double Layer Printed Lanyard with ID Card",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/lanyard-and-id-card/double-layer-printed-lanyard-id-card"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\notebooksAndDiaries.js",
+  "oldSlug": "a5-premium-hardcover-notebook",
+  "sku": "A5-PREMIUM-NOTEBOOK",
+  "name": "A5 Premium Hardcover Notebook",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/notebooks-and-diary-sets/a5-premium-hardcover-notebook"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\notebooksAndDiaries.js",
+  "oldSlug": "a5-spiral-bound-notebook",
+  "sku": "SPIRAL-NOTEBOOK",
+  "name": "A5 Spiral Bound Notebook",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/notebooks-and-diary-sets/a5-spiral-bound-notebook"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\notebooksAndDiaries.js",
+  "oldSlug": "executive-a5-pu-leather-diary",
+  "sku": "EXECUTIVE-DIARY",
+  "name": "Executive A5 PU Leather Diary",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/notebooks-and-diary-sets/executive-a5-pu-leather-diary"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\notebooksAndDiaries.js",
+  "oldSlug": "a5-hardbound-ruled-notebook",
+  "sku": "HARDCOVER-NOTEBOOK",
+  "name": "A5 Hardbound Ruled Notebook",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/notebooks-and-diary-sets/a5-hardbound-ruled-notebook"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\notebooksAndDiaries.js",
+  "oldSlug": "eco-friendly-cork-notebook",
+  "sku": "CORK-NOTEBOOK",
+  "name": "Eco-Friendly Cork Cover Notebook",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/notebooks-and-diary-sets/eco-friendly-cork-notebook"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\notebooksAndDiaries.js",
+  "oldSlug": "premium-notebook-diary-gift-set",
+  "sku": "NOTEBOOK-DIARY-SET",
+  "name": "Premium Notebook & Diary Gift Set",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/notebooks-and-diary-sets/premium-notebook-diary-gift-set"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\pensAndWritingSets.js",
+  "oldSlug": "premium-metal-ball-pen",
+  "sku": "METAL-PEN-PREMIUM",
+  "name": "Premium Metal Ball Pen",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/pen-and-writing-set/premium-metal-ball-pen"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\pensAndWritingSets.js",
+  "oldSlug": "smooth-writing-gel-pen",
+  "sku": "GEL-PEN-OFFICE",
+  "name": "Smooth Writing Gel Pen",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/pen-and-writing-set/smooth-writing-gel-pen"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\pensAndWritingSets.js",
+  "oldSlug": "deluxe-pen-writing-set",
+  "sku": "WRITING-SET-DELUXE",
+  "name": "Deluxe Pen & Writing Set",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/pen-and-writing-set/deluxe-pen-writing-set"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\pensAndWritingSets.js",
+  "oldSlug": "economy-ball-pen",
+  "sku": "BALL-PEN-BASIC",
+  "name": "Economy Ball Pen",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/pen-and-writing-set/economy-ball-pen"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\pensAndWritingSets.js",
+  "oldSlug": "executive-pen-gift-set",
+  "sku": "EXECUTIVE-GIFT-PEN",
+  "name": "Executive Pen Gift Set",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/pen-and-writing-set/executive-pen-gift-set"
+ },
+ {
+  "file": "backend-next\\data\\products\\office\\pensAndWritingSets.js",
+  "oldSlug": "dual-stylus-ball-pen",
+  "sku": "STYLUS-PEN-PRO",
+  "name": "Dual Stylus & Ball Pen",
+  "status": "SAME_SLUG",
+  "currentPath": "/office-and-writing/pen-and-writing-set/dual-stylus-ball-pen"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "classic-white-polo-t-shirt",
+  "sku": "POLO-M-WHITE",
+  "name": "Classic White Polo T-Shirt",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "navy-blue-polo-t-shirt",
+  "sku": "POLO-M-NAVY",
+  "name": "Navy Blue Polo T-Shirt",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "black-polo-t-shirt",
+  "sku": "POLO-M-BLACK",
+  "name": "Black Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/customized-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "grey-polo-t-shirt",
+  "sku": "POLO-M-GREY",
+  "name": "Grey Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/promotional-collar-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "red-polo-t-shirt",
+  "sku": "POLO-M-RED",
+  "name": "Red Polo T-Shirt",
+  "status": "NO_MATCH",
+  "currentPath": ""
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "royal-blue-polo-t-shirt",
+  "sku": "POLO-M-ROYALBLUE",
+  "name": "Royal Blue Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/custom-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "green-polo-t-shirt",
+  "sku": "POLO-M-GREEN",
+  "name": "Green Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/event-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "yellow-polo-t-shirt",
+  "sku": "POLO-M-YELLOW",
+  "name": "Yellow Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/t-shirt-in-delhi"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "maroon-polo-t-shirt",
+  "sku": "POLO-M-MAROON",
+  "name": "Maroon Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/corporate-polo-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "sky-blue-polo-t-shirt",
+  "sku": "POLO-M-SKYBLUE",
+  "name": "Sky Blue Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/t-shirt-printing"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "orange-polo-t-shirt",
+  "sku": "POLO-M-ORANGE",
+  "name": "Orange Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/custom-t-shirt-printing"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "purple-polo-t-shirt",
+  "sku": "POLO-M-PURPLE",
+  "name": "Purple Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/logo-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "pink-polo-t-shirt",
+  "sku": "POLO-M-PINK",
+  "name": "Pink Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/promotional-cotton-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\poloTshirts.js",
+  "oldSlug": "olive-polo-t-shirt",
+  "sku": "POLO-M-OLIVE",
+  "name": "Olive Polo T-Shirt",
+  "status": "SKU_MATCH",
+  "currentPath": "/apparel-and-accessories/polo-t-shirts/promotional-sports-t-shirts"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "classic-white-round-neck-t-shirt",
+  "sku": "RND-M-WHITE",
+  "name": "Classic White Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/classic-white-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "classic-black-round-neck-t-shirt",
+  "sku": "RND-M-BLACK",
+  "name": "Classic Black Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/classic-black-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "navy-blue-round-neck-t-shirt",
+  "sku": "RND-M-NAVY",
+  "name": "Navy Blue Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/navy-blue-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "light-grey-round-neck-t-shirt",
+  "sku": "RND-M-GREY",
+  "name": "Light Grey Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/light-grey-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "classic-red-round-neck-t-shirt",
+  "sku": "RND-M-RED",
+  "name": "Classic Red Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/classic-red-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "forest-green-round-neck-t-shirt",
+  "sku": "RND-M-GREEN",
+  "name": "Forest Green Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/forest-green-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "bright-biege-round-neck-t-shirt",
+  "sku": "RND-M-BIEGE",
+  "name": "Bright Biege Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/bright-biege-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "maroon-round-neck-t-shirt",
+  "sku": "RND-M-MAROON",
+  "name": "Maroon Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/maroon-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "olive-round-neck-t-shirt",
+  "sku": "RND-M-OLIVE",
+  "name": "Olive Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/olive-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\roundneckTshirts.js",
+  "oldSlug": "dark-blue-round-neck-t-shirt",
+  "sku": "RND-M-DARK-BLUE",
+  "name": "Dark Blue Round Neck T-Shirt",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/round-neck-t-shirts/dark-blue-round-neck-t-shirt"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "classic-optical-usb-mouse",
+  "sku": "OPTICAL-MOUSE-CLASSIC",
+  "name": "Classic Optical USB Mouse",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/classic-optical-usb-mouse"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "wireless-silent-mouse",
+  "sku": "WIRELESS-MOUSE-SILENT",
+  "name": "Wireless Silent Mouse",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/wireless-silent-mouse"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "ergonomic-professional-mouse",
+  "sku": "ERGONOMIC-MOUSE-PRO",
+  "name": "Ergonomic Professional Mouse",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/ergonomic-professional-mouse"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "bluetooth-ultra-slim-mouse",
+  "sku": "BT-MOUSE-ULTRA",
+  "name": "Bluetooth Ultra-Slim Mouse",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/bluetooth-ultra-slim-mouse"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "standard-wired-office-keyboard",
+  "sku": "WIRED-KEYBOARD-OFFICE",
+  "name": "Standard Wired Office Keyboard",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/standard-wired-office-keyboard"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "compact-wireless-keyboard",
+  "sku": "WIRELESS-KEYBOARD-COMPACT",
+  "name": "Compact Wireless Keyboard",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/compact-wireless-keyboard"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "multi-device-bluetooth-keyboard",
+  "sku": "BT-KEYBOARD-MULTI",
+  "name": "Multi-Device Bluetooth Keyboard",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/multi-device-bluetooth-keyboard"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\computerAccessories.js",
+  "oldSlug": "professional-mechanical-keyboard",
+  "sku": "MECHANICAL-KEYBOARD-PRO",
+  "name": "Professional Mechanical Keyboard",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/computer-accessories/professional-mechanical-keyboard"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\mousePads.js",
+  "oldSlug": "xl-desktop-mouse-pad",
+  "sku": "DESKMAT-XL",
+  "name": "XL Desktop Mouse Pad",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/desktop-and-mousepad/xl-desktop-mouse-pad"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\mousePads.js",
+  "oldSlug": "extended-gaming-mouse-pad",
+  "sku": "GAMING-PAD-L",
+  "name": "Extended Gaming Mouse Pad",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/desktop-and-mousepad/extended-gaming-mouse-pad"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\mousePads.js",
+  "oldSlug": "round-pu-leather-mouse-pad",
+  "sku": "ROUND-MOUSEPAD",
+  "name": "Round PU Leather Mouse Pad",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/desktop-and-mousepad/round-pu-leather-mouse-pad"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\mousePads.js",
+  "oldSlug": "anti-slip-rubber-mouse-pad",
+  "sku": "ANTI-SLIP-MOUSEPAD",
+  "name": "Anti-Slip Rubber Mouse Pad",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/desktop-and-mousepad/anti-slip-rubber-mouse-pad"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\powerBanks.js",
+  "oldSlug": "10000mah-slim-power-bank",
+  "sku": "POWERBANK-10K-SLIM",
+  "name": "10,000mAh Slim Power Bank",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/power-banks/10000mah-slim-power-bank"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\powerBanks.js",
+  "oldSlug": "20000mah-fast-charging-power-bank",
+  "sku": "POWERBANK-20K-PRO",
+  "name": "20,000mAh Fast Charging Power Bank",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/power-banks/20000mah-fast-charging-power-bank"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\powerBanks.js",
+  "oldSlug": "mini-pocket-power-bank-5000mah",
+  "sku": "POWERBANK-MINI-POCKET",
+  "name": "Mini Pocket Power Bank 5000mAh",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/power-banks/mini-pocket-power-bank-5000mah"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\powerBanks.js",
+  "oldSlug": "wireless-charging-power-bank-10000mah",
+  "sku": "POWERBANK-WIRELESS-QI",
+  "name": "Wireless Charging Power Bank 10,000mAh",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/power-banks/wireless-charging-power-bank-10000mah"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\powerBanks.js",
+  "oldSlug": "solar-portable-power-bank-10000mah",
+  "sku": "POWERBANK-SOLAR-PORTABLE",
+  "name": "Solar Portable Power Bank 10,000mAh",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/power-banks/solar-portable-power-bank-10000mah"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\wirelessChargers.js",
+  "oldSlug": "fast-charging-wireless-pad",
+  "sku": "WIRELESS-PAD-FAST",
+  "name": "Fast Charging Wireless Pad",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/wireless-charging/fast-charging-wireless-pad"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\wirelessChargers.js",
+  "oldSlug": "wireless-charger-stand",
+  "sku": "WIRELESS-STAND-FAST",
+  "name": "Wireless Charger Stand",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/wireless-charging/wireless-charger-stand"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\wirelessChargers.js",
+  "oldSlug": "3-in-1-wireless-charging-dock",
+  "sku": "WIRELESS-DOCK-3IN1",
+  "name": "3-in-1 Wireless Charging Dock",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/wireless-charging/3-in-1-wireless-charging-dock"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\wirelessChargers.js",
+  "oldSlug": "magsafe-compatible-wireless-charger",
+  "sku": "WIRELESS-MAGSAFE",
+  "name": "MagSafe Compatible Wireless Charger",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/wireless-charging/magsafe-compatible-wireless-charger"
+ },
+ {
+  "file": "backend-next\\data\\products\\technology\\wirelessChargers.js",
+  "oldSlug": "wooden-finish-wireless-charger",
+  "sku": "WIRELESS-WOOD-CHARGER",
+  "name": "Wooden Finish Wireless Charger",
+  "status": "SAME_SLUG",
+  "currentPath": "/technology-accessories/wireless-charging/wooden-finish-wireless-charger"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "classic-silk-tie",
+  "sku": "TIE-M-SILK",
+  "name": "Classic Silk Tie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/classic-silk-tie"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "formal-cotton-tie",
+  "sku": "TIE-M-COTTON",
+  "name": "Formal Cotton Tie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/formal-cotton-tie"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "polyester-corporate-tie",
+  "sku": "TIE-M-POLY",
+  "name": "Polyester Corporate Tie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/polyester-corporate-tie"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "striped-office-tie",
+  "sku": "TIE-M-STRIPE",
+  "name": "Striped Office Tie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/striped-office-tie"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "red-power-tie",
+  "sku": "TIE-M-RED",
+  "name": "Red Power Tie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/red-power-tie"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "royal-blue-tie",
+  "sku": "TIE-M-BLUE",
+  "name": "Royal Blue Tie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/royal-blue-tie"
+ },
+ {
+  "file": "backend-next\\data\\products\\ties.js",
+  "oldSlug": "corporate-tie-gift-set",
+  "sku": "TIE-M-GIFTSET",
+  "name": "Corporate Tie Gift Set",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/ties/corporate-tie-gift-set"
+ },
+ {
+  "file": "backend-next\\data\\products\\trophiesMomento\\trophies.js",
+  "oldSlug": "golden-excellence-award-trophy",
+  "sku": "TROPHY-GOLDEN-CUP",
+  "name": "Golden Excellence Award Trophy",
+  "status": "SAME_SLUG",
+  "currentPath": "/trophy-and-momento/trophy-and-momento/golden-excellence-award-trophy"
+ },
+ {
+  "file": "backend-next\\data\\products\\trophiesMomento\\trophies.js",
+  "oldSlug": "silver-star-achievement-trophy",
+  "sku": "TROPHY-SILVER-STAR",
+  "name": "Silver Star Achievement Trophy",
+  "status": "SAME_SLUG",
+  "currentPath": "/trophy-and-momento/trophy-and-momento/silver-star-achievement-trophy"
+ },
+ {
+  "file": "backend-next\\data\\products\\trophiesMomento\\trophies.js",
+  "oldSlug": "elegant-crystal-award-trophy",
+  "sku": "TROPHY-CRYSTAL-ELEGANT",
+  "name": "Elegant Crystal Award Trophy",
+  "status": "SAME_SLUG",
+  "currentPath": "/trophy-and-momento/trophy-and-momento/elegant-crystal-award-trophy"
+ },
+ {
+  "file": "backend-next\\data\\products\\trophiesMomento\\trophies.js",
+  "oldSlug": "wooden-plaque-award-trophy",
+  "sku": "TROPHY-WOODEN-PLAQUE",
+  "name": "Wooden Plaque Award Trophy",
+  "status": "SAME_SLUG",
+  "currentPath": "/trophy-and-momento/trophy-and-momento/wooden-plaque-award-trophy"
+ },
+ {
+  "file": "backend-next\\data\\products\\trophiesMomento\\trophies.js",
+  "oldSlug": "shield-style-award-trophy",
+  "sku": "TROPHY-SHIELD-AWARD",
+  "name": "Shield Style Award Trophy",
+  "status": "SAME_SLUG",
+  "currentPath": "/trophy-and-momento/trophy-and-momento/shield-style-award-trophy"
+ },
+ {
+  "file": "backend-next\\data\\products\\trophiesMomento\\trophies.js",
+  "oldSlug": "premium-acrylic-award-trophy",
+  "sku": "TROPHY-ACRYLIC-PREMIUM",
+  "name": "Premium Acrylic Award Trophy",
+  "status": "SAME_SLUG",
+  "currentPath": "/trophy-and-momento/trophy-and-momento/premium-acrylic-award-trophy"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "corporate-bomber-jacket",
+  "sku": "WH-M-JACKET1",
+  "name": "Corporate Bomber Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/corporate-bomber-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "premium-zipper-jacket",
+  "sku": "WH-M-JACKET2",
+  "name": "Premium Zipper Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/premium-zipper-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "professional-puffer-jacket",
+  "sku": "WH-M-JACKET3",
+  "name": "Professional Puffer Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/professional-puffer-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "executive-softshell-jacket",
+  "sku": "WH-M-JACKET4",
+  "name": "Executive Softshell Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/executive-softshell-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "classic-corporate-jacket",
+  "sku": "WH-M-JACKET5",
+  "name": "Classic Corporate Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/classic-corporate-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "waterproof-corporate-jacket",
+  "sku": "WH-M-JACKET6",
+  "name": "Waterproof Corporate Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/waterproof-corporate-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "3-in-1-system-jacket",
+  "sku": "WH-M-JACKET7",
+  "name": "3-in-1 System Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/3-in-1-system-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "professional-parka-jacket",
+  "sku": "WH-M-JACKET8",
+  "name": "Professional Parka Jacket",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/professional-parka-jacket"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "corporate-fleece-hoodie",
+  "sku": "WH-M-HOODIE1",
+  "name": "Corporate Fleece Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/corporate-fleece-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "executive-pullover-hoodie",
+  "sku": "WH-M-HOODIE2",
+  "name": "Executive Pullover Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/executive-pullover-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "full-zip-corporate-hoodie",
+  "sku": "WH-M-HOODIE3",
+  "name": "Full-Zip Corporate Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/full-zip-corporate-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "performance-tech-hoodie",
+  "sku": "WH-M-HOODIE4",
+  "name": "Performance Tech Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/performance-tech-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "premium-logo-hoodie",
+  "sku": "WH-M-HOODIE5",
+  "name": "Premium Logo Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/premium-logo-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "thermal-lined-hoodie",
+  "sku": "WH-M-HOODIE6",
+  "name": "Thermal Lined Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/thermal-lined-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "lightweight-travel-hoodie",
+  "sku": "WH-M-HOODIE7",
+  "name": "Lightweight Travel Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/lightweight-travel-hoodie"
+ },
+ {
+  "file": "backend-next\\data\\products\\winterWear.js",
+  "oldSlug": "corporate-zip-up-hoodie",
+  "sku": "WH-M-HOODIE8",
+  "name": "Corporate Zip-Up Hoodie",
+  "status": "SAME_SLUG",
+  "currentPath": "/apparel-and-accessories/winter-wear/corporate-zip-up-hoodie"
+ }
+]

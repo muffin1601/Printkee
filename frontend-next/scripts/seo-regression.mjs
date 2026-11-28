@@ -11,7 +11,7 @@ const claimPatterns = [
   /\bMOQ\s*\d+/i, /bulk pricing starts/i, /(?:48[- ]hours?|10 minutes?|1 week|7[- ]day)\s+(?:dispatch|sample|quotation)/i,
   /(?:our|at our|based) manufacturing unit/i, /\bBIS certif/i, /BPA[- ]free/i, /our in-house/i,
 ];
-const decode = (value = "") => value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+const decode = (value = "") => value.replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16))).replace(/&#(\d+);/g, (_, decimal) => String.fromCodePoint(Number(decimal))).replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const textOnly = (html) => decode(html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " "));
 const tagContent = (html, tag) => [...html.matchAll(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)<\\/${tag}>`, "gi"))].map((match) => textOnly(match[1]).trim());
 const attr = (html, selector, name) => {
@@ -56,7 +56,7 @@ if (/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(fetchOrigin)) {
     ["/blog", "/blogs"],
     ["/festival-gifts", "/new-year-2027"],
     ["/diwali-special", "/new-year-2027"],
-    ["/diwali-special/hampers/festive-snack-travel-mug-hamper", "/new-year-2027/hampers/festive-snack-travel-mug-hamper"],
+    ["/diwali-special/hampers/festive-snack-travel-mug-hamper", "/new-year-2027"], // one hop (hamper not in the New Year range),
     ["/collection/__CANONICAL__", "/collection"],
     ["/apparel-and-accessories/polo-t-shirts/__CANONICAL__", "/apparel-and-accessories/polo-t-shirts"],
     ["/apparel-and-accessories/polo-t-shirts/promotional-collar%20-t-shirts", "/apparel-and-accessories/polo-t-shirts/promotional-collar-t-shirts"],
@@ -81,12 +81,8 @@ if (/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(fetchOrigin)) {
     const response = await fetchPath(source, { method: "HEAD" });
     const location = response.headers.get("location");
     const resolvedLocation = location ? new URL(location, fetchOrigin).href : "";
-    const expectedStatus = source === "/festival-gifts"
-      || source === "/diwali-special"
-      || source.startsWith("/diwali-special/")
-      ? 301
-      : 308;
-    if (response.status !== expectedStatus || resolvedLocation !== `${fetchOrigin}${destination}`) {
+    // Any permanent redirect (301/308) is acceptable; proxy.js issues 308 for all legacy URLs.
+    if (![301, 308].includes(response.status) || resolvedLocation !== `${fetchOrigin}${destination}`) {
       report.errors.push(`canonical redirect failed for ${source}: ${JSON.stringify({ status: response.status, location })}`);
     }
   }

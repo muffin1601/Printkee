@@ -1,0 +1,783 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-28T09:57:37.554Z",
+ "policy": "seo-recovery-2026-11-28-released-holds",
+ "writableFields": [
+  "name",
+  "seo.metaTitle",
+  "seo.metaDescription",
+  "description.long",
+  "description.short",
+  "images",
+  "subImages"
+ ],
+ "items": [
+  {
+   "id": "694a4cff1672b568808e3798",
+   "slug": "corporate-polo-t-shirts",
+   "sku": "POLO-M-MAROON",
+   "category": "apparel-and-accessories",
+   "subcategory": "polo-t-shirts",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Corporate Polo t-shirts",
+    "seo.metaTitle": " Polo T-Shirts | Corporate Branding",
+    "seo.metaDescription": "Elegant polo t-shirts for corporate branding.",
+    "description.long": " polo t-shirt with embroidered logo branding.",
+    "description.short": "Corporate polo",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/maroon (1).webp",
+      "altText": "View 1",
+      "_id": "694a4cff1672b568808e379a"
+     },
+     {
+      "url": "/assets/products/polo/maroon (2).webp",
+      "altText": "View 2",
+      "_id": "694a4cff1672b568808e379b"
+     },
+     {
+      "url": "/assets/products/polo/maroon (3).webp",
+      "altText": "View 3",
+      "_id": "694a4cff1672b568808e379c"
+     },
+     {
+      "url": "/assets/products/polo/maroon (4).webp",
+      "altText": "View 4",
+      "_id": "694a4cff1672b568808e379d"
+     }
+    ]
+   },
+   "after": {
+    "name": "Maroon Polo T-Shirt",
+    "seo.metaTitle": "Maroon Polo T-Shirt – Custom Logo Polo T-Shirts",
+    "seo.metaDescription": "Maroon Polo T-Shirt in Cotton Blend (Maroon, sizes S–XXL). Ask Printkee for logo branding and a bulk corporate quote for this polo T-shirt.",
+    "description.long": " polo t-shirt with embroidered logo branding.\n<!-- seo-recovery:start -->\n<p>The Maroon Polo T-Shirt (SKU POLO-M-MAROON) is listed in Printkee's polo T-shirts collection and is made of Cotton Blend. Listed colour: Maroon. Available sizes: S, M, L, XL and XXL.</p>\n<p>Polo T-shirts are a common choice for staff uniforms, client-facing teams, corporate events and exhibition stands, where a collared look is preferred over a round-neck tee. Companies typically order a size-wise mix for a team and add a chest logo.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity by size, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "description.short": "Maroon Polo T-Shirt in Cotton Blend for corporate gifting and branding.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/maroon (1).webp",
+      "altText": "Maroon Polo T-Shirt – view 1",
+      "_id": "694a4cff1672b568808e379a"
+     },
+     {
+      "url": "/assets/products/polo/maroon (2).webp",
+      "altText": "Maroon Polo T-Shirt – view 2",
+      "_id": "694a4cff1672b568808e379b"
+     },
+     {
+      "url": "/assets/products/polo/maroon (3).webp",
+      "altText": "Maroon Polo T-Shirt – view 3",
+      "_id": "694a4cff1672b568808e379c"
+     },
+     {
+      "url": "/assets/products/polo/maroon (4).webp",
+      "altText": "Maroon Polo T-Shirt – view 4",
+      "_id": "694a4cff1672b568808e379d"
+     }
+    ]
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "description.short": "Short description was missing or too brief",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Database description is incomplete; confirm the pictured polo and embroidery availability.",
+    "decision": "release_neutral",
+    "suppress": [
+     "siblingColours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4cff1672b568808e379f",
+   "slug": "t-shirt-printing",
+   "sku": "POLO-M-SKYBLUE",
+   "category": "apparel-and-accessories",
+   "subcategory": "polo-t-shirts",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "T-shirt Printing",
+    "seo.metaTitle": " Polo T-Shirts | Summer Staff Wear",
+    "seo.metaDescription": "Comfortable polo t-shirts for staff uniforms.",
+    "description.long": "Comfortable polo t-shirt perfect for summer promotions.",
+    "description.short": "Comfortable  polo.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/sky-blue (1).webp",
+      "altText": "View 1",
+      "_id": "694a4cff1672b568808e37a1"
+     },
+     {
+      "url": "/assets/products/polo/sky-blue (2).webp",
+      "altText": "View 2",
+      "_id": "694a4cff1672b568808e37a2"
+     },
+     {
+      "url": "/assets/products/polo/sky-blue (3).webp",
+      "altText": "View 3",
+      "_id": "694a4cff1672b568808e37a3"
+     },
+     {
+      "url": "/assets/products/polo/sky-blue (4).webp",
+      "altText": "View 4",
+      "_id": "694a4cff1672b568808e37a4"
+     }
+    ]
+   },
+   "after": {
+    "name": "Sky Blue Polo T-Shirt",
+    "seo.metaTitle": "Sky Blue Polo T-Shirt – Custom Logo Polo T-Shirts",
+    "seo.metaDescription": "Sky Blue Polo T-Shirt in Cotton Blend (Sky Blue, sizes S–XXL). Ask Printkee for logo branding and a bulk corporate quote for this polo T-shirt.",
+    "description.long": "Comfortable polo t-shirt perfect for summer promotions.\n<!-- seo-recovery:start -->\n<p>The Sky Blue Polo T-Shirt (SKU POLO-M-SKYBLUE) is listed in Printkee's polo T-shirts collection and is made of Cotton Blend. Listed colour: Sky Blue. Available sizes: S, M, L, XL and XXL.</p>\n<p>Polo T-shirts are a common choice for staff uniforms, client-facing teams, corporate events and exhibition stands, where a collared look is preferred over a round-neck tee. Companies typically order a size-wise mix for a team and add a chest logo.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity by size, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "description.short": "Sky Blue Polo T-Shirt in Cotton Blend for corporate gifting and branding.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/sky-blue (1).webp",
+      "altText": "Sky Blue Polo T-Shirt – view 1",
+      "_id": "694a4cff1672b568808e37a1"
+     },
+     {
+      "url": "/assets/products/polo/sky-blue (2).webp",
+      "altText": "Sky Blue Polo T-Shirt – view 2",
+      "_id": "694a4cff1672b568808e37a2"
+     },
+     {
+      "url": "/assets/products/polo/sky-blue (3).webp",
+      "altText": "Sky Blue Polo T-Shirt – view 3",
+      "_id": "694a4cff1672b568808e37a3"
+     },
+     {
+      "url": "/assets/products/polo/sky-blue (4).webp",
+      "altText": "Sky Blue Polo T-Shirt – view 4",
+      "_id": "694a4cff1672b568808e37a4"
+     }
+    ]
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "description.short": "Short description was missing or too brief",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Product name/slug describe printing, while image alt and copy describe a sky-blue polo product; verify page identity.",
+    "decision": "release_neutral",
+    "suppress": [
+     "siblingColours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4cff1672b568808e37a6",
+   "slug": "custom-t-shirt-printing",
+   "sku": "POLO-M-ORANGE",
+   "category": "apparel-and-accessories",
+   "subcategory": "polo-t-shirts",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Custom T-Shirt Printing",
+    "seo.metaTitle": "Bright Polo T-Shirts | Outdoor Event Wear",
+    "seo.metaDescription": "Vibrant polo t-shirts for outdoor events.",
+    "description.long": "Bright polo t-shirt ideal for outdoor events.",
+    "description.short": "Bright polo.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/orange (1).webp",
+      "altText": "View 1",
+      "_id": "694a4cff1672b568808e37a8"
+     },
+     {
+      "url": "/assets/products/polo/orange (2).webp",
+      "altText": "View 2",
+      "_id": "694a4cff1672b568808e37a9"
+     },
+     {
+      "url": "/assets/products/polo/orange (3).webp",
+      "altText": "View 3",
+      "_id": "694a4cff1672b568808e37aa"
+     },
+     {
+      "url": "/assets/products/polo/orange (4).webp",
+      "altText": "View 4",
+      "_id": "694a4cff1672b568808e37ab"
+     }
+    ]
+   },
+   "after": {
+    "name": "Orange Polo T-Shirt",
+    "seo.metaTitle": "Orange Polo T-Shirt – Custom Logo Polo T-Shirts",
+    "seo.metaDescription": "Orange Polo T-Shirt in Cotton Blend (Orange, sizes S–XXL). Ask Printkee for logo branding and a bulk corporate quote for this polo T-shirt.",
+    "description.long": "Bright polo t-shirt ideal for outdoor events.\n<!-- seo-recovery:start -->\n<p>The Orange Polo T-Shirt (SKU POLO-M-ORANGE) is listed in Printkee's polo T-shirts collection and is made of Cotton Blend. Listed colour: Orange. Available sizes: S, M, L, XL and XXL.</p>\n<p>Polo T-shirts are a common choice for staff uniforms, client-facing teams, corporate events and exhibition stands, where a collared look is preferred over a round-neck tee. Companies typically order a size-wise mix for a team and add a chest logo.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity by size, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "description.short": "Orange Polo T-Shirt in Cotton Blend for corporate gifting and branding.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/orange (1).webp",
+      "altText": "Orange Polo T-Shirt – view 1",
+      "_id": "694a4cff1672b568808e37a8"
+     },
+     {
+      "url": "/assets/products/polo/orange (2).webp",
+      "altText": "Orange Polo T-Shirt – view 2",
+      "_id": "694a4cff1672b568808e37a9"
+     },
+     {
+      "url": "/assets/products/polo/orange (3).webp",
+      "altText": "Orange Polo T-Shirt – view 3",
+      "_id": "694a4cff1672b568808e37aa"
+     },
+     {
+      "url": "/assets/products/polo/orange (4).webp",
+      "altText": "Orange Polo T-Shirt – view 4",
+      "_id": "694a4cff1672b568808e37ab"
+     }
+    ]
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "description.short": "Short description was missing or too brief",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Product name/slug describe printing, while copy and image describe an orange polo product; verify page identity.",
+    "decision": "release_neutral",
+    "suppress": [
+     "siblingColours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4cff1672b568808e37ad",
+   "slug": "logo-t-shirts",
+   "sku": "POLO-M-PURPLE",
+   "category": "apparel-and-accessories",
+   "subcategory": "polo-t-shirts",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Logo t-shirts",
+    "seo.metaTitle": "Trendy Polo T-Shirts | Stylish Corporate Wear",
+    "seo.metaDescription": "Fashionable polo t-shirts for corporate branding.",
+    "description.long": "Trendy polo t-shirt designed for stylish branding.",
+    "description.short": "Trendy polo.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/purple (1).webp",
+      "altText": "View 1",
+      "_id": "694a4cff1672b568808e37af"
+     },
+     {
+      "url": "/assets/products/polo/purple (2).webp",
+      "altText": "View 2",
+      "_id": "694a4cff1672b568808e37b0"
+     },
+     {
+      "url": "/assets/products/polo/purple (3).webp",
+      "altText": "View 3",
+      "_id": "694a4cff1672b568808e37b1"
+     },
+     {
+      "url": "/assets/products/polo/purple (4).webp",
+      "altText": "View 4",
+      "_id": "694a4cff1672b568808e37b2"
+     }
+    ]
+   },
+   "after": {
+    "name": "Purple Polo T-Shirt",
+    "seo.metaTitle": "Purple Polo T-Shirt – Custom Logo Polo T-Shirts",
+    "seo.metaDescription": "Purple Polo T-Shirt in Cotton Blend (Purple, sizes S–XXL). Ask Printkee for logo branding and a bulk corporate quote for this polo T-shirt.",
+    "description.long": "Trendy polo t-shirt designed for stylish branding.\n<!-- seo-recovery:start -->\n<p>The Purple Polo T-Shirt (SKU POLO-M-PURPLE) is listed in Printkee's polo T-shirts collection and is made of Cotton Blend. Listed colour: Purple. Available sizes: S, M, L, XL and XXL.</p>\n<p>Polo T-shirts are a common choice for staff uniforms, client-facing teams, corporate events and exhibition stands, where a collared look is preferred over a round-neck tee. Companies typically order a size-wise mix for a team and add a chest logo.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity by size, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "description.short": "Purple Polo T-Shirt in Cotton Blend for corporate gifting and branding.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/purple (1).webp",
+      "altText": "Purple Polo T-Shirt – view 1",
+      "_id": "694a4cff1672b568808e37af"
+     },
+     {
+      "url": "/assets/products/polo/purple (2).webp",
+      "altText": "Purple Polo T-Shirt – view 2",
+      "_id": "694a4cff1672b568808e37b0"
+     },
+     {
+      "url": "/assets/products/polo/purple (3).webp",
+      "altText": "Purple Polo T-Shirt – view 3",
+      "_id": "694a4cff1672b568808e37b1"
+     },
+     {
+      "url": "/assets/products/polo/purple (4).webp",
+      "altText": "Purple Polo T-Shirt – view 4",
+      "_id": "694a4cff1672b568808e37b2"
+     }
+    ]
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "description.short": "Short description was missing or too brief",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Product name suggests logo T-shirts, while source copy and image describe a purple polo; verify page identity.",
+    "decision": "release_neutral",
+    "suppress": [
+     "siblingColours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4cff1672b568808e37b4",
+   "slug": "promotional-cotton-t-shirts",
+   "sku": "POLO-M-PINK",
+   "category": "apparel-and-accessories",
+   "subcategory": "polo-t-shirts",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Promotional cotton t-shirts",
+    "seo.metaTitle": "Polo T-Shirts | Casual Corporate Wear",
+    "seo.metaDescription": "Comfortable polo t-shirts for campaigns and branding.",
+    "description.long": "Soft polo t-shirt suitable for events and campaigns.",
+    "description.short": "Soft polo.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/pink (1).webp",
+      "altText": "View 1",
+      "_id": "694a4cff1672b568808e37b6"
+     },
+     {
+      "url": "/assets/products/polo/pink (2).webp",
+      "altText": "View 2",
+      "_id": "694a4cff1672b568808e37b7"
+     },
+     {
+      "url": "/assets/products/polo/pink (3).webp",
+      "altText": "View 3",
+      "_id": "694a4cff1672b568808e37b8"
+     },
+     {
+      "url": "/assets/products/polo/pink (4).webp",
+      "altText": "View 4",
+      "_id": "694a4cff1672b568808e37b9"
+     }
+    ]
+   },
+   "after": {
+    "name": "Pink Polo T-Shirt",
+    "seo.metaTitle": "Pink Polo T-Shirt – Custom Logo Polo T-Shirts",
+    "seo.metaDescription": "Pink Polo T-Shirt in Cotton Blend (Pink, sizes S–XXL). Ask Printkee for logo branding and a bulk corporate quote for this polo T-shirt.",
+    "description.long": "Soft polo t-shirt suitable for events and campaigns.\n<!-- seo-recovery:start -->\n<p>The Pink Polo T-Shirt (SKU POLO-M-PINK) is listed in Printkee's polo T-shirts collection and is made of Cotton Blend. Listed colour: Pink. Available sizes: S, M, L, XL and XXL.</p>\n<p>Polo T-shirts are a common choice for staff uniforms, client-facing teams, corporate events and exhibition stands, where a collared look is preferred over a round-neck tee. Companies typically order a size-wise mix for a team and add a chest logo.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity by size, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "description.short": "Pink Polo T-Shirt in Cotton Blend for corporate gifting and branding.",
+    "subImages": [
+     {
+      "url": "/assets/products/polo/pink (1).webp",
+      "altText": "Pink Polo T-Shirt – view 1",
+      "_id": "694a4cff1672b568808e37b6"
+     },
+     {
+      "url": "/assets/products/polo/pink (2).webp",
+      "altText": "Pink Polo T-Shirt – view 2",
+      "_id": "694a4cff1672b568808e37b7"
+     },
+     {
+      "url": "/assets/products/polo/pink (3).webp",
+      "altText": "Pink Polo T-Shirt – view 3",
+      "_id": "694a4cff1672b568808e37b8"
+     },
+     {
+      "url": "/assets/products/polo/pink (4).webp",
+      "altText": "Pink Polo T-Shirt – view 4",
+      "_id": "694a4cff1672b568808e37b9"
+     }
+    ]
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "description.short": "Short description was missing or too brief",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Product name says cotton T-shirts; material says cotton blend; verify composition.",
+    "decision": "release_neutral",
+    "suppress": [
+     "siblingColours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4d001672b568808e37d6",
+   "slug": "navy-blue-round-neck-t-shirt",
+   "sku": "RND-M-NAVY",
+   "category": "apparel-and-accessories",
+   "subcategory": "round-neck-t-shirts",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Dryfit Round Neck T-Shirts",
+    "seo.metaTitle": "Custom Navy Round Neck T-Shirts | Team Branding",
+    "seo.metaDescription": "High-quality navy blue round neck t-shirts for team wear.",
+    "description.long": "Elegant navy blue round neck t-shirt for everyday wear and branding needs.",
+    "subImages": [
+     {
+      "url": "/assets/products/roundneck/navy-blue (1).webp",
+      "altText": "View 1",
+      "_id": "694a4d001672b568808e37d8"
+     },
+     {
+      "url": "/assets/products/roundneck/navy-blue (2).webp",
+      "altText": "View 2",
+      "_id": "694a4d001672b568808e37d9"
+     },
+     {
+      "url": "/assets/products/roundneck/navy-blue (3).webp",
+      "altText": "View 3",
+      "_id": "694a4d001672b568808e37da"
+     },
+     {
+      "url": "/assets/products/roundneck/navy-blue (4).webp",
+      "altText": "View 4",
+      "_id": "694a4d001672b568808e37db"
+     }
+    ]
+   },
+   "after": {
+    "name": "Navy Blue Round Neck T-Shirt",
+    "seo.metaTitle": "Navy Blue Round Neck T-Shirt – Custom Printed T-Shirts",
+    "seo.metaDescription": "Navy Blue Round Neck T-Shirt in Cotton Blend (Navy Blue, sizes S–XXL). Ask Printkee for logo branding and a bulk corporate quote for this round neck T-shirt.",
+    "description.long": "Elegant navy blue round neck t-shirt for everyday wear and branding needs.\n<!-- seo-recovery:start -->\n<p>The Navy Blue Round Neck T-Shirt (SKU RND-M-NAVY) is listed in Printkee's round neck T-shirts collection and is made of Cotton Blend. Listed colour: Navy Blue. Available sizes: S, M, L, XL and XXL. Other colours listed in this collection under the same SKU series: Biege, Black, Dark Blue, Forest Green, Light Grey, Maroon, Olive, Red and White.</p>\n<p>Round neck T-shirts are widely used for event giveaways, marathons, product launches, college and community programmes and casual team wear. They suit larger print areas on the front or back as well as small chest logos.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity by size, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "subImages": [
+     {
+      "url": "/assets/products/roundneck/navy-blue (1).webp",
+      "altText": "Navy Blue Round Neck T-Shirt – view 1",
+      "_id": "694a4d001672b568808e37d8"
+     },
+     {
+      "url": "/assets/products/roundneck/navy-blue (2).webp",
+      "altText": "Navy Blue Round Neck T-Shirt – view 2",
+      "_id": "694a4d001672b568808e37d9"
+     },
+     {
+      "url": "/assets/products/roundneck/navy-blue (3).webp",
+      "altText": "Navy Blue Round Neck T-Shirt – view 3",
+      "_id": "694a4d001672b568808e37da"
+     },
+     {
+      "url": "/assets/products/roundneck/navy-blue (4).webp",
+      "altText": "Navy Blue Round Neck T-Shirt – view 4",
+      "_id": "694a4d001672b568808e37db"
+     }
+    ]
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Product name says Dryfit while the material field only says cotton blend. Verify any performance-fabric claim before publication.",
+    "decision": "release_as_planned",
+    "suppress": [],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4d031672b568808e39b5",
+   "slug": "a5-premium-hardcover-notebook",
+   "sku": "A5-PREMIUM-NOTEBOOK",
+   "category": "office-and-writing",
+   "subcategory": "notebooks-and-diary-sets",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Custom printed Notebook",
+    "seo.metaTitle": "A5 Premium Hardcover Notebook | Corporate Notebooks India",
+    "seo.metaDescription": "Premium A5 hardcover notebooks with custom logo printing for corporate gifting and employee kits.",
+    "description.long": "A5 premium hardcover notebook with smooth ruled pages, ideal for corporate offices, employee kits, events, conferences, and branded promotional gifting. Custom logo printing and embossing available for bulk orders."
+   },
+   "after": {
+    "name": "A5 Premium Hardcover Notebook",
+    "seo.metaTitle": "A5 Premium Hardcover Notebook",
+    "seo.metaDescription": "A5 Premium Hardcover Notebook in Hardcover PU (A5). Ask Printkee for logo branding and a bulk corporate quote for this notebook.",
+    "description.long": "A5 premium hardcover notebook with smooth ruled pages, ideal for corporate offices, employee kits, events, conferences, and branded promotional gifting. Custom logo printing and embossing available for bulk orders.\n<!-- seo-recovery:start -->\n<p>The A5 Premium Hardcover Notebook (SKU A5-PREMIUM-NOTEBOOK) is listed in Printkee's notebooks and diary sets collection and is made of Hardcover PU. Size: A5.</p>\n<p>Notebooks and diaries are used in employee welcome kits, conference kits, training programmes and year-end corporate gifting, and are kept on the desk long after an event. Covers are typically branded with a logo.</p>\n<p>Listed branding option: Logo Printing / Embossing. For a quote, share the quantity, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->"
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance"
+   },
+   "warnings": [],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Photo shows blue and brown notebooks; the record specifies a black A5 notebook.",
+    "decision": "release_neutral",
+    "suppress": [
+     "colours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4d041672b568808e3a26",
+   "slug": "classic-metal-corporate-keychain",
+   "sku": "KEYCHAIN-METAL-CLASSIC",
+   "category": "collection",
+   "subcategory": "keychains",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Classic Corporate Keychain",
+    "seo.metaTitle": "Classic Metal Corporate Keychain | Custom Engraving India",
+    "seo.metaDescription": "Premium metal corporate keychain with custom engraving for branding & gifting.",
+    "description.long": "Premium metal keychain suitable for corporate gifting, brand promotion, employee welcome kits, and event giveaways. Supports custom engraving and logo branding."
+   },
+   "after": {
+    "name": "Classic Metal Corporate Keychain",
+    "seo.metaTitle": "Classic Metal Corporate Keychain – Custom Logo Keychains",
+    "seo.metaDescription": "Classic Metal Corporate Keychain. Ask Printkee for logo branding and a bulk corporate quote for this keychain.",
+    "description.long": "Premium metal keychain suitable for corporate gifting, brand promotion, employee welcome kits, and event giveaways. Supports custom engraving and logo branding.\n<!-- seo-recovery:start -->\n<p>The Classic Metal Corporate Keychain (SKU KEYCHAIN-METAL-CLASSIC) is listed in Printkee's keychains collection.</p>\n<p>Keychains are low-cost, high-reach giveaways for events, dealer meets, automobile and real-estate handovers, and as additions to welcome kits. Small branding areas suit simple logos or short text.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->"
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance"
+   },
+   "warnings": [
+    "Material not recorded",
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Photo shows cork-strap keychains; the record specifies a silver metal keychain.",
+    "decision": "release_neutral",
+    "suppress": [
+     "colours",
+     "material"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4d051672b568808e3a8a",
+   "slug": "premium-foldable-travel-bag",
+   "sku": "FOLD-BAG-PREMIUM",
+   "category": "bags-and-travel",
+   "subcategory": "foldable-bags",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "name": "Promotional Corporate Duffle Bag",
+    "seo.metaTitle": "Premium Foldable Travel Bag | Custom Branded Corporate Gift Bags India",
+    "seo.metaDescription": "High-quality foldable travel bags with custom logo printing for corporate gifting & events.",
+    "description.long": "Premium foldable travel bag designed for executive gifting, corporate travel kits, event giveaways, and brand promotions. Spacious, durable, and foldable into a compact pouch."
+   },
+   "after": {
+    "name": "Premium Foldable Travel Bag",
+    "seo.metaTitle": "Premium Foldable Travel Bag – Custom Foldable Bags",
+    "seo.metaDescription": "Premium Foldable Travel Bag in Oxford Polyester (Black, XL). Ask Printkee for logo branding and a bulk corporate quote for this foldable bag.",
+    "description.long": "Premium foldable travel bag designed for executive gifting, corporate travel kits, event giveaways, and brand promotions. Spacious, durable, and foldable into a compact pouch.\n<!-- seo-recovery:start -->\n<p>The Premium Foldable Travel Bag (SKU FOLD-BAG-PREMIUM) is listed in Printkee's foldable bags collection and is made of Oxford Polyester. Listed colour: Black. Size: XL.</p>\n<p>Foldable bags are used as event and exhibition giveaways, retail carry bags, travel merchandise and reusable-bag initiatives. Their compact folded size makes them easy to distribute in large quantities.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->"
+   },
+   "reasons": {
+    "name": "Restored original descriptive name (seed record with the same SKU)",
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance"
+   },
+   "warnings": [
+    "No measurable specification (dimensions/capacity/weight) recorded"
+   ],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Photo shows a small black pouch; the record describes an XL foldable travel bag.",
+    "decision": "release_as_planned",
+    "suppress": [],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4d071672b568808e3b98",
+   "slug": "anti-slip-rubber-mouse-pad",
+   "sku": "ANTI-SLIP-MOUSEPAD",
+   "category": "technology-accessories",
+   "subcategory": "desktop-and-mousepad",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "seo.metaTitle": "Anti-Slip Rubber Mouse Pad | Custom Printed Corporate Mouse Pads",
+    "seo.metaDescription": "Budget-friendly anti-slip mouse pads with logo printing for corporate offices & promotions.",
+    "description.long": "Durable anti-slip rubber mouse pad designed for daily office use, employee welcome kits, promotional events, and corporate branding campaigns."
+   },
+   "after": {
+    "seo.metaTitle": "Anti-Slip Rubber Mouse Pad – Custom Printed Mouse Pads",
+    "seo.metaDescription": "Anti-Slip Rubber Mouse Pad in Anti-Slip Rubber (240 x 200 mm). Ask Printkee for logo branding and a bulk corporate quote for this mouse pad.",
+    "description.long": "Durable anti-slip rubber mouse pad designed for daily office use, employee welcome kits, promotional events, and corporate branding campaigns.\n<!-- seo-recovery:start -->\n<p>The Anti-Slip Rubber Mouse Pad (SKU ANTI-SLIP-MOUSEPAD) is listed in Printkee's desktop and mousepad collection and is made of Anti-Slip Rubber. Size: 240 x 200 mm. Base Type: Non-Skid Rubber.</p>\n<p>Mouse pads and desk mats are used as office and work-from-home desk accessories, new-joiner kit items and gaming or tech-event merchandise. The full surface can carry a logo or a custom design.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->"
+   },
+   "reasons": {
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance"
+   },
+   "warnings": [],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Photo shows a blue printed pad; the record specifies black.",
+    "decision": "release_neutral",
+    "suppress": [
+     "colours"
+    ],
+    "nameOverride": null
+   }
+  },
+  {
+   "id": "694a4d0a1672b568808e3cf8",
+   "slug": "matte-black-corporate-mug",
+   "sku": "H2413 -Stainless Steel",
+   "category": "drink-ware",
+   "subcategory": "coffee-mug",
+   "hold": "",
+   "sourceUpdatedAt": "2026-10-16T06:13:27.737Z",
+   "before": {
+    "seo.metaTitle": "Matte Black Corporate Coffee Mug | Custom Logo Mugs India",
+    "seo.metaDescription": "Premium matte black coffee mug for corporate gifting with engraving & logo printing.",
+    "description.long": "<P>– DuraMug Spill Proof Suction Mug with Oval Handle</P>\n<P>– Spill-proof suction mechanism to prevent accidental spills</P>\n<P>– Sleek and sturdy design</P>\n<P>– Capacity of approximately 350ml</P>\n<P>– Practical and reliable option for beverage enjoyment</P>",
+    "images": [
+     {
+      "url": "https://printkee.com/uploads/products/1784355373309-645258194.jpeg",
+      "altText": "Suction mug",
+      "_id": "6a5b1b4fa618d4b2cd5ace42"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534137714-293518089.webp",
+      "altText": "",
+      "_id": "6a5dd47fa618d4b2cd5b5727"
+     }
+    ],
+    "subImages": [
+     {
+      "url": "https://printkee.com/uploads/products/1784534065932-180722117.webp",
+      "altText": "",
+      "_id": "6a5dd47fa618d4b2cd5b5728"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534079262-239782569.webp",
+      "altText": "",
+      "_id": "6a5dd47fa618d4b2cd5b572a"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534089316-528910667.webp",
+      "altText": "",
+      "_id": "6a5dd47fa618d4b2cd5b572b"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534094640-773062906.webp",
+      "altText": "",
+      "_id": "6a5dd47fa618d4b2cd5b572c"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534101840-904389233.webp",
+      "altText": "",
+      "_id": "6a5dd47fa618d4b2cd5b572e"
+     }
+    ]
+   },
+   "after": {
+    "seo.metaTitle": "H2413 - Spill Proof Suction mug with Oval handle",
+    "seo.metaDescription": "H2413 - Spill Proof Suction mug with Oval handle in Stainless Steel. Ask Printkee for logo branding and a bulk corporate quote.",
+    "description.long": "<P>– DuraMug Spill Proof Suction Mug with Oval Handle</P>\n<P>– Spill-proof suction mechanism to prevent accidental spills</P>\n<P>– Sleek and sturdy design</P>\n<P>– Capacity of approximately 350ml</P>\n<P>– Practical and reliable option for beverage enjoyment</P>\n<!-- seo-recovery:start -->\n<p>The H2413 - Spill Proof Suction mug with Oval handle (SKU H2413 -Stainless Steel) is listed in Printkee's coffee mug collection and is made of Stainless Steel. Listed colour: Black. Capacity: 350 ml.</p>\n<p>Coffee mugs are ordered for office pantries, employee welcome kits, client gifts and event giveaways, and stay in daily use on desks.</p>\n<p>Branding options for this item are confirmed during quotation, based on your artwork and the available branding area. For a quote, share the quantity, your logo file, preferred logo position and delivery location; pricing and timelines are confirmed after the brief is reviewed.</p>\n<!-- seo-recovery:end -->",
+    "images": [
+     {
+      "url": "https://printkee.com/uploads/products/1784355373309-645258194.jpeg",
+      "altText": "Suction mug",
+      "_id": "6a5b1b4fa618d4b2cd5ace42"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534137714-293518089.webp",
+      "altText": "H2413 - Spill Proof Suction mug with Oval handle in Black – image 2",
+      "_id": "6a5dd47fa618d4b2cd5b5727"
+     }
+    ],
+    "subImages": [
+     {
+      "url": "https://printkee.com/uploads/products/1784534065932-180722117.webp",
+      "altText": "H2413 - Spill Proof Suction mug with Oval handle in Black – view 1",
+      "_id": "6a5dd47fa618d4b2cd5b5728"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534079262-239782569.webp",
+      "altText": "H2413 - Spill Proof Suction mug with Oval handle in Black – view 2",
+      "_id": "6a5dd47fa618d4b2cd5b572a"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534089316-528910667.webp",
+      "altText": "H2413 - Spill Proof Suction mug with Oval handle in Black – view 3",
+      "_id": "6a5dd47fa618d4b2cd5b572b"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534094640-773062906.webp",
+      "altText": "H2413 - Spill Proof Suction mug with Oval handle in Black – view 4",
+      "_id": "6a5dd47fa618d4b2cd5b572c"
+     },
+     {
+      "url": "https://printkee.com/uploads/products/1784534101840-904389233.webp",
+      "altText": "H2413 - Spill Proof Suction mug with Oval handle in Black – view 5",
+      "_id": "6a5dd47fa618d4b2cd5b572e"
+     }
+    ]
+   },
+   "reasons": {
+    "seo.metaTitle": "Unique, descriptive title: product name + buyer intent",
+    "seo.metaDescription": "Fact-based snippet from material, colour and size fields",
+    "description.long": "Owner copy preserved; appended verified facts, buyer use and quotation guidance",
+    "images": "Descriptive alt text for primary/gallery images",
+    "subImages": "Replaced generic 'View n' alt text"
+   },
+   "warnings": [],
+   "holdResolution": {
+    "previousHold": "Prior review hold: Suction mug identity conflicts with matte-black ceramic SEO copy; verify the actual item.",
+    "decision": "release_as_planned",
+    "suppress": [],
+    "nameOverride": null
+   }
+  }
+ ]
+}

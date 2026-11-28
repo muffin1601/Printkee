@@ -26,19 +26,17 @@ export async function getSitemapPartition(segment) {
 
   if (segment === "seo-pages-1") {
     const curatedEntries = [...tshirtSeoPaths, ...catalogSeoPaths, ...keywordSolutionPaths].map((path) => entry(path));
-    try {
-      const response = await fetch(`${BACKEND}/api/sitemap-data`, { cache: "no-store" });
-      if (!response.ok) return curatedEntries;
+      const response = await fetch(`${BACKEND}/api/sitemap-data`, { cache: "no-store", signal: AbortSignal.timeout(10000) });
+      if (!response.ok) throw new Error(`Sitemap data request failed with HTTP ${response.status}`);
       const data = await response.json();
       return [
         ...curatedEntries,
         ...(data.seoPages || []).filter((item) => item.path && item.canonicalUrl === `${SITE_URL}${item.path}`)
           .map((item) => entry(item.path, item.significantContentUpdatedAt || item.updatedAt)),
       ];
-    } catch { return curatedEntries; }
   }
 
-  const response = await fetch(`${BACKEND}/api/sitemap-data`, { cache: "no-store" });
+  const response = await fetch(`${BACKEND}/api/sitemap-data`, { cache: "no-store", signal: AbortSignal.timeout(10000) });
   if (!response.ok) throw new Error(`Sitemap data request failed with HTTP ${response.status}`);
   const data = await response.json();
   if (segment === "categories") {

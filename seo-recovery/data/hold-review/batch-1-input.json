@@ -1,0 +1,242 @@
+[
+ {
+  "id": "694a4d021672b568808e38db",
+  "sku": "APRON-BIB",
+  "slug": "bib-apron",
+  "category": "apparel-and-accessories",
+  "subcategory": "aprons",
+  "hold": "Prior review hold: Photo shows a red bib apron; the record specifies black."
+ },
+ {
+  "id": "694a4d011672b568808e38d4",
+  "sku": "APRON-CANVAS",
+  "slug": "canvas-apron",
+  "category": "apparel-and-accessories",
+  "subcategory": "aprons",
+  "hold": "Prior review hold: Photo shows a green apron; the record specifies brown canvas."
+ },
+ {
+  "id": "694a4d021672b568808e38e3",
+  "sku": "APRON-CUSTOM",
+  "slug": "custom-printed-apron",
+  "category": "apparel-and-accessories",
+  "subcategory": "aprons",
+  "hold": "Prior review hold: Photo shows a dark-blue apron; the record specifies white."
+ },
+ {
+  "id": "694a4d021672b568808e38e7",
+  "sku": "APRON-DISPOSABLE",
+  "slug": "disposable-apron",
+  "category": "apparel-and-accessories",
+  "subcategory": "aprons",
+  "hold": "Prior review hold: Photo shows a green reusable-looking apron; the record describes a blue disposable apron."
+ },
+ {
+  "id": "694a4d011672b568808e38cc",
+  "sku": "APRON-KITCHEN",
+  "slug": "kitchen-apron",
+  "category": "apparel-and-accessories",
+  "subcategory": "aprons",
+  "hold": "Prior review hold: Cotton description conflicts with polyester cotton blend material; verify composition and branding methods."
+ },
+ {
+  "id": "694a4d021672b568808e38df",
+  "sku": "APRON-WAIST",
+  "slug": "waist-apron",
+  "category": "apparel-and-accessories",
+  "subcategory": "aprons",
+  "hold": "Prior review hold: Photo shows a full bib-style apron; the record describes a waist apron."
+ },
+ {
+  "id": "694a4d051672b568808e3a6a",
+  "sku": "ANTITHEFT-BAG-PRO",
+  "slug": "anti-theft-laptop-backpack",
+  "category": "bags-and-travel",
+  "subcategory": "backpacks",
+  "hold": "Prior review hold: Photo shows a black-and-orange backpack; the record specifies gray."
+ },
+ {
+  "id": "694a4d091672b568808e3cdf",
+  "sku": "BAMBOO-SPORT-750ML",
+  "slug": "bamboo-sports-sipper-bottle",
+  "category": "drink-ware",
+  "subcategory": "bamboo-bottle",
+  "hold": "Prior review hold: Photo shows a steel-colored bottle; the record specifies a natural-wood bamboo sports bottle."
+ },
+ {
+  "id": "694a4d0a1672b568808e3ce4",
+  "sku": "BAMBOO-TEA-FLASK",
+  "slug": "bamboo-tea-infuser-bottle",
+  "category": "drink-ware",
+  "subcategory": "bamboo-bottle",
+  "hold": "Prior review hold: Photo shows an orange bottle; the claimed bamboo tea infuser is not apparent."
+ },
+ {
+  "id": "694a4d0a1672b568808e3cf1",
+  "sku": "H2412-Stainless Steel Mug",
+  "slug": "classic-steel-coffee-mug",
+  "category": "drink-ware",
+  "subcategory": "coffee-mug",
+  "hold": "Prior review hold: Stainless steel identity conflicts with ceramic SEO copy/features and ceramic HSN; verify the actual item."
+ },
+ {
+  "id": "694a4d0a1672b568808e3cf8",
+  "sku": "H2413 -Stainless Steel",
+  "slug": "matte-black-corporate-mug",
+  "category": "drink-ware",
+  "subcategory": "coffee-mug",
+  "hold": "Prior review hold: Suction mug identity conflicts with matte-black ceramic SEO copy; verify the actual item."
+ },
+ {
+  "id": "694a4d061672b568808e3b2a",
+  "sku": "BT-MOUSE-ULTRA",
+  "slug": "bluetooth-ultra-slim-mouse",
+  "category": "technology-accessories",
+  "subcategory": "computer-accessories",
+  "hold": "Prior review hold: Photo shows a black mouse; the record specifies a silver aluminium-and-ABS mouse."
+ },
+ {
+  "id": "694a4d061672b568808e3b1a",
+  "sku": "WIRELESS-MOUSE-SILENT",
+  "slug": "wireless-silent-mouse",
+  "category": "technology-accessories",
+  "subcategory": "computer-accessories",
+  "hold": "Prior review hold: Photo shows a pink mouse; the record specifies gray."
+ },
+ {
+  "id": "694a4d081672b568808e3c15",
+  "sku": "CORK-SD-NATURAL",
+  "slug": "natural-cork-table-mat",
+  "category": "eco-products",
+  "subcategory": "cork-serving-decorate",
+  "hold": "Prior review hold: Photo shows a dark tray with a cup; the record describes a natural-cork table mat."
+ },
+ {
+  "id": "694a4d071672b568808e3b98",
+  "sku": "ANTI-SLIP-MOUSEPAD",
+  "slug": "anti-slip-rubber-mouse-pad",
+  "category": "technology-accessories",
+  "subcategory": "desktop-and-mousepad",
+  "hold": "Prior review hold: Photo shows a blue printed pad; the record specifies black."
+ },
+ {
+  "id": "694a4d071672b568808e3b88",
+  "sku": "GAMING-PAD-L",
+  "slug": "extended-gaming-mouse-pad",
+  "category": "technology-accessories",
+  "subcategory": "desktop-and-mousepad",
+  "hold": "Prior review hold: Photo shows a compact angular mouse pad; the record specifies an extended 900 x 400 mm pad."
+ },
+ {
+  "id": "694a4d071672b568808e3b90",
+  "sku": "ROUND-MOUSEPAD",
+  "slug": "round-pu-leather-mouse-pad",
+  "category": "technology-accessories",
+  "subcategory": "desktop-and-mousepad",
+  "hold": "Prior review hold: Photo shows a rectangular gray pad; the record specifies a round brown PU-leather pad."
+ },
+ {
+  "id": "694a4d051672b568808e3aa3",
+  "sku": "DUFFLE-BAG-PREMIUM",
+  "slug": "premium-leatherette-duffle-bag",
+  "category": "bags-and-travel",
+  "subcategory": "duffle-bags",
+  "hold": "Prior review hold: Photo shows a gray fabric duffle; the record specifies brown leatherette."
+ },
+ {
+  "id": "694a4d051672b568808e3a94",
+  "sku": "DUFFLE-BAG-SPORT",
+  "slug": "classic-sports-duffle-bag",
+  "category": "bags-and-travel",
+  "subcategory": "duffle-bags",
+  "hold": "Prior review hold: Photo shows a gray duffle; the record specifies black."
+ },
+ {
+  "id": "694a4d051672b568808e3a9d",
+  "sku": "DUFFLE-BAG-TRAVEL",
+  "slug": "travel-and-gym-duffle-bag",
+  "category": "bags-and-travel",
+  "subcategory": "duffle-bags",
+  "hold": "Prior review hold: Photo shows a gray duffle; the record specifies blue."
+ },
+ {
+  "id": "694a4d051672b568808e3aa9",
+  "sku": "DUFFLE-BAG-WEEKENDER",
+  "slug": "weekender-travel-duffle-bag",
+  "category": "bags-and-travel",
+  "subcategory": "duffle-bags",
+  "hold": "Prior review hold: Photo shows a blue fabric duffle; the record specifies black canvas and leatherette."
+ },
+ {
+  "id": "694a4d021672b568808e3924",
+  "sku": "A4-PRO-FILE",
+  "slug": "a4-professional-document-file",
+  "category": "office-and-writing",
+  "subcategory": "file-and-folder",
+  "hold": "Prior review hold: Photo shows multiple colored files; the record specifies a black A4 document file."
+ },
+ {
+  "id": "694a4d031672b568808e393c",
+  "sku": "CLIP-FILE",
+  "slug": "plastic-a4-clip-file",
+  "category": "office-and-writing",
+  "subcategory": "file-and-folder",
+  "hold": "Prior review hold: Photo shows several colored files; the record specifies a transparent plastic clip file."
+ },
+ {
+  "id": "694a4d021672b568808e392c",
+  "sku": "EXPAND-FOLDER",
+  "slug": "expandable-accordion-file-folder",
+  "category": "office-and-writing",
+  "subcategory": "file-and-folder",
+  "hold": "Prior review hold: Photo shows multicolor folders; the record specifies a blue folder."
+ },
+ {
+  "id": "694a4d051672b568808e3a7b",
+  "sku": "FOLD-BAG-COMPACT",
+  "slug": "compact-foldable-shopping-bag",
+  "category": "bags-and-travel",
+  "subcategory": "foldable-bags",
+  "hold": "Prior review hold: Photo shows a pink foldable bag set; the record specifies blue."
+ },
+ {
+  "id": "694a4d051672b568808e3a8a",
+  "sku": "FOLD-BAG-PREMIUM",
+  "slug": "premium-foldable-travel-bag",
+  "category": "bags-and-travel",
+  "subcategory": "foldable-bags",
+  "hold": "Prior review hold: Photo shows a small black pouch; the record describes an XL foldable travel bag."
+ },
+ {
+  "id": "694a4d051672b568808e3a84",
+  "sku": "FOLD-BAG-ZIP",
+  "slug": "zipper-foldable-tote-bag",
+  "category": "bags-and-travel",
+  "subcategory": "foldable-bags",
+  "hold": "Prior review hold: Photo shows a blue tote; the record specifies red."
+ },
+ {
+  "id": "694a4d001672b568808e385d",
+  "sku": "HAT-BUCKET-REV",
+  "slug": "reversible-bucket-hat",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Photo shows a red bucket hat; the recorded reversible color pairs do not include red."
+ },
+ {
+  "id": "694a4d001672b568808e3863",
+  "sku": "HAT-ONE-BASEBALL",
+  "slug": "classic-baseball-cap",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Page is categorized as a hat and slug says baseball cap; confirm whether this is a distinct cap page or a duplicate of color variants. Photo shows a black bucket hat; the record describes an adjustable baseball cap."
+ },
+ {
+  "id": "694a4d011672b568808e386b",
+  "sku": "HAT-ONE-BEANIE",
+  "slug": "knit-beanie-winter-hat",
+  "category": "apparel-and-accessories",
+  "subcategory": "hats",
+  "hold": "Prior review hold: Database product name says Cotton Hat while material and copy identify acrylic knit. Photo shows a straw hat; the record describes an acrylic-knit winter beanie."
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "id": "694a4d0a1672b568808e3cf8",
+  "sku": "H2413 -Stainless Steel",
+  "decision": "release_as_planned",
+  "suppress": [],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4d071672b568808e3b98",
+  "sku": "ANTI-SLIP-MOUSEPAD",
+  "decision": "release_neutral",
+  "suppress": [
+   "colours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4d051672b568808e3a8a",
+  "sku": "FOLD-BAG-PREMIUM",
+  "decision": "release_as_planned",
+  "suppress": [],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4d041672b568808e3a26",
+  "sku": "KEYCHAIN-METAL-CLASSIC",
+  "decision": "release_neutral",
+  "suppress": [
+   "colours",
+   "material"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4d031672b568808e39b5",
+  "sku": "A5-PREMIUM-NOTEBOOK",
+  "decision": "release_neutral",
+  "suppress": [
+   "colours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4cff1672b568808e3798",
+  "sku": "POLO-M-MAROON",
+  "decision": "release_neutral",
+  "suppress": [
+   "siblingColours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4cff1672b568808e37a6",
+  "sku": "POLO-M-ORANGE",
+  "decision": "release_neutral",
+  "suppress": [
+   "siblingColours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4cff1672b568808e37b4",
+  "sku": "POLO-M-PINK",
+  "decision": "release_neutral",
+  "suppress": [
+   "siblingColours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4cff1672b568808e37ad",
+  "sku": "POLO-M-PURPLE",
+  "decision": "release_neutral",
+  "suppress": [
+   "siblingColours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4cff1672b568808e379f",
+  "sku": "POLO-M-SKYBLUE",
+  "decision": "release_neutral",
+  "suppress": [
+   "siblingColours"
+  ],
+  "nameOverride": null
+ },
+ {
+  "id": "694a4d001672b568808e37d6",
+  "sku": "RND-M-NAVY",
+  "decision": "release_as_planned",
+  "suppress": [],
+  "nameOverride": null
+ }
+]

@@ -16,24 +16,18 @@ const BACKEND = process.env.BACKEND_URL;
 export const revalidate = 900;
 export const dynamicParams = true;
 
+// null only for a confirmed 404. Other failures throw: during ISR revalidation Next.js
+// keeps serving the last good page, and an uncached request gets a temporary 5xx
+// instead of a false 404 (previously any backend hiccup became "Not found").
 async function getSubcategory(category, subcategory) {
   const backendSubcategory = toBackendSubcategorySlug(subcategory);
-  try {
-    const res = await fetch(
-      `${BACKEND}/api/subcategory/subcategory-fetch/${encodeURIComponent(category)}/${encodeURIComponent(backendSubcategory)}`,
-      { next: { revalidate: 900, tags: [`subcategory:${category}:${subcategory}`] } }
-    );
-
-    if (res.status === 404) return null;
-    if (!res.ok) {
-      throw new Error(`Subcategory API returned ${res.status} for ${category}/${subcategory}`);
-    }
-
-    return res.json();
-  } catch (error) {
-    console.error(`Subcategory fetch failed for ${category}/${subcategory}:`, error.message);
-    return null;
-  }
+  const res = await fetch(
+    `${BACKEND}/api/subcategory/subcategory-fetch/${encodeURIComponent(category)}/${encodeURIComponent(backendSubcategory)}`,
+    { next: { revalidate: 900, tags: [`subcategory:${category}:${subcategory}`] } }
+  );
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Subcategory API returned ${res.status} for ${category}/${subcategory}`);
+  return res.json();
 }
 
 export async function generateMetadata({ params }) {
@@ -144,7 +138,7 @@ export default async function SubcategoryPage({ params }) {
           itemListElement: products.slice(0, 20).map((prod, i) => ({
             "@type": "ListItem",
             position: i + 1,
-            url:  `${BASE}/${category}/${subcategory}/${toPublicProductSlug(prod.slug)}`,
+            url:  `${BASE}/${category}/${subcategory}/${encodeURIComponent(toPublicProductSlug(prod.slug))}`,
             name: prod.name,
           })),
         }

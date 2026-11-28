@@ -81,7 +81,14 @@ app.use(
 app.use(express.json({ limit: "2mb" }));
 
 /* Serve uploaded files (images, blog photos, etc.) */
-app.use("/uploads", express.static("uploads"));
+// .jfif is JPEG; without an explicit type it is served as application/octet-stream,
+// which search engines do not treat as an image. (Nginx needs the same mapping — see
+// seo-recovery/DEPLOYMENT-CHECKLIST.md.)
+app.use("/uploads", express.static("uploads", {
+  setHeaders: (res, filePath) => {
+    if (/\.jfif$/i.test(filePath)) res.setHeader("Content-Type", "image/jpeg");
+  },
+}));
 
 /* ==============================
    DATABASE

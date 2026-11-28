@@ -9,15 +9,14 @@ import { getSeoLandingPage, pathFromSegments, seoLandingMetadata } from "../../.
 const BASE = "https://printkee.com";
 const BACKEND = process.env.BACKEND_URL;
 
+// null only for a confirmed 404; other failures throw (temporary 5xx, not a false 404).
 async function getCategory(slug) {
-  try {
-    const res = await fetch(`${BACKEND}/api/category/categories/${slug}`, {
-      cache: "no-store",
-    });
-    return res.ok ? res.json() : null;
-  } catch {
-    return null;
-  }
+  const res = await fetch(`${BACKEND}/api/category/categories/${encodeURIComponent(slug)}`, {
+    cache: "no-store",
+  });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Category API returned ${res.status} for ${slug}`);
+  return res.json();
 }
 
 export async function generateMetadata({ params }) {

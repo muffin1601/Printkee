@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/bags-and-travel",
+    "status": 500
+  },
+  {
+    "path": "/bags-and-travel/backpacks",
+    "status": 500
+  },
+  {
+    "path": "/collection/welcome-kits/executive-employee-welcome-kit",
+    "status": 500
+  },
+  {
+    "path": "/not-a-real-page",
+    "status": 500
+  }
+]

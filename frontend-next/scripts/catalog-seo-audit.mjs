@@ -29,7 +29,9 @@ for (let start = 0; start < paths.length; start += 12) {
 }
 
 const errors = [];
-if (pages.length !== 105) errors.push(`Expected 105 catalogue and solution SEO pages, found ${pages.length}`);
+// 2026-11-28: 60 near-duplicate intent variants now canonicalise to their topic hub and are
+// excluded from the sitemap; 14 hubs + 31 solution pages (incl. /solutions) remain.
+if (pages.length !== 45) errors.push(`Expected 45 catalogue and solution SEO pages, found ${pages.length}`);
 for (const page of pages) {
   if (page.status !== 200) errors.push(`${page.path}: HTTP ${page.status}`);
   if (page.h1.length !== 1) errors.push(`${page.path}: expected one H1, found ${page.h1.length}`);

@@ -1,0 +1,433 @@
+﻿url,page_type,in_sitemap_before_live,in_sitemap_after_local,change,status_after,robots_after,self_canonical_after
+https://printkee.com/,homepage,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/about,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons/bib-apron,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons/canvas-apron,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons/custom-printed-apron,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons/disposable-apron,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons/kitchen-apron,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/aprons/waist-apron,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-black-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-cream-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-green-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-grey-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-light-grey-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-maroon-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-navy-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-orange-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-pink-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-white-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/caps/classic-yellow-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/corporate-shirts,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/corporate-shirts/black-corporate-shirt,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/corporate-shirts/navy-corporate-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/corporate-shirts/purple-corporate-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/corporate-shirts/white-corporate-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/casual-cotton-bucket-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/classic-baseball-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/classic-fedora-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/classic-wool-beret,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/knit-beanie-winter-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/mesh-back-trucker-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/military-boonie-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/panama-straw-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/premium-fitted-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/reversible-bucket-hat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/hats/sports-visor-cap,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/branding-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/corporate-polo-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/custom-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/custom-t-shirt-printing,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/customized-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/event-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/logo-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/personalized-polo-t-shirts,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/promotional-collar-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/promotional-cotton-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/promotional-sports-t-shirts,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/t-shirt-in-delhi,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/polo-t-shirts/t-shirt-printing,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/bright-biege-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/classic-black-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/classic-red-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/classic-white-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/dark-blue-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/forest-green-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/light-grey-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/maroon-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/navy-blue-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/round-neck-t-shirts/olive-round-neck-t-shirt,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/classic-silk-tie,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/corporate-tie-gift-set,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/formal-cotton-tie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/polyester-corporate-tie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/red-power-tie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/royal-blue-tie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/ties/striped-office-tie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/3-in-1-system-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/classic-corporate-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/corporate-bomber-jacket,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/corporate-fleece-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/corporate-zip-up-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/executive-pullover-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/executive-softshell-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/full-zip-corporate-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/lightweight-travel-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/performance-tech-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/premium-logo-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/premium-zipper-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/professional-parka-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/professional-puffer-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/thermal-lined-hoodie,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/apparel-and-accessories/winter-wear/waterproof-corporate-jacket,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/awards-trophies,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/awards-trophies/bulk-awards-trophies,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/awards-trophies/corporate-awards-trophies,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/awards-trophies/personalized-awards-trophies,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bags,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/bags-and-travel,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks/anti-theft-laptop-backpack,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks/classic-corporate-office-backpack,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks/economy-corporate-backpack,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks/premium-executive-backpack,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks/professional-laptop-backpack,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/backpacks/travel-outdoor-promotional-backpack,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/duffle-bags,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/duffle-bags/classic-sports-duffle-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/duffle-bags/premium-leatherette-duffle-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/duffle-bags/travel-and-gym-duffle-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/duffle-bags/weekender-travel-duffle-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/foldable-bags,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/foldable-bags/compact-foldable-shopping-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/foldable-bags/premium-foldable-travel-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/foldable-bags/zipper-foldable-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags/executive-canvas-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags/foldable-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags/natural-jute-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags/premium-canvas-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags/premium-cotton-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags-and-travel/tote-bags/printed-jute-tote-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bags/bulk-bags,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bags/corporate-bags,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bags/logo-printed-bags,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bags/personalized-bags,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bags/promotional-bags,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/blog/688c9ce3f316fb8d48be1279,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blog/6897a1d967f8f01adc2fccd4,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blog/69313c73362dfa880a0f5cb7,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blog/6937f5de42a2917631db3f23,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blog/6af8348f6e33a31976d1ae25,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blog/best-corporate-diwali-gifts-delhi-ncr-2026,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blog/corporate-diwali-gifts-buying-guide-2026,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/blogs,blog,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/bottles,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/bottles/bulk-bottles,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bottles/corporate-bottles,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bottles/logo-printed-bottles,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bottles/personalized-bottles,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/bottles/promotional-bottles,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/brands,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/adidas,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/american-tourister,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/boat,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/fuzo,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/jack-and-jones,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/noise,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/portronics,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/puma,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/rare-rabbit,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/scott-international,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/swiss-military,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/brands/wildcraft,brand,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/caps,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/caps/bulk-caps,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/caps/logo-printed-caps,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/caps/personalized-caps,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/caps/promotional-caps,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/collection,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/acrylic-printed-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/carabiner-metal-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/classic-metal-corporate-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/custom-name-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/eco-friendly-bamboo-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/led-light-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/metal-ring-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/premium-leather-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/rectangle-metal-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/keychains/round-printed-keychain,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks/classic-round-promotional-wall-clock,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks/digital-led-desk-clock,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks/modern-promotional-desk-clock,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks/premium-metal-wall-clock,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks/square-promotional-wall-clock,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/promotional-clocks/wooden-finish-promotional-clock,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/welcome-kits,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/welcome-kits/basic-corporate-welcome-kit,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/welcome-kits/eco-friendly-welcome-kit,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/welcome-kits/essential-employee-welcome-kit,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/welcome-kits/executive-employee-welcome-kit,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/collection/welcome-kits/premium-corporate-welcome-kit,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/contact,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/corporate-gifting,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/delhi/corporate-gifts,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/bamboo-bottle,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/bamboo-bottle/bamboo-sports-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/bamboo-bottle/bamboo-tea-infuser-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/bamboo-bottle/bamboo-thermo-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/bamboo-bottle/classic-eco-friendly-bamboo-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/bamboo-bottle/premium-bamboo-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/ceramic-mug,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/ceramic-mug/classic-ceramic-coffee-mug-2,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/ceramic-mug/color-inside-ceramic-mug,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/ceramic-mug/matte-finish-ceramic-mug,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/coffee-mug,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/coffee-mug/classic-steel-coffee-mug,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/coffee-mug/double-wall-insulated-mug,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/coffee-mug/magic-suction-mug-with-stainless-steel-inside,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/coffee-mug/matte-black-corporate-mug,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/coffee-mug/stainless-steel-coffee-mug,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper/classic-metal-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper/double-wall-insulated-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper/fruit-infuser-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper/premium-stainless-steel-sipper-bottle,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper/sporty-plastic-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/sipper/thermos-style-vacuum-sipper-bottle,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/steel-mug,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/drink-ware/steel-mug/stainless-steel-double-wall-coffee-mug,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-friendly-gifts,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/eco-friendly-gifts/bulk-eco-friendly-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/eco-friendly-gifts/corporate-eco-friendly-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/eco-friendly-gifts/promotional-eco-friendly-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/eco-products,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-coaster,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-coaster/4-piece-cork-coasters,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-coaster/large-grain-cork-coasters,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-coaster/natural-cork-coasters,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-coaster/square-brige-cork-coasters,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-corporate-gifting-combo,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-a,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-b,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-c,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-corporate-gifting-combo/corporate-cork-gift-combo-d,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-desk-top-accessories,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-desk-top-accessories/cork-desktop-calendar,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-desk-top-accessories/cork-fabric-diary,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-desk-top-accessories/cork-pen-pencil-holder,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-desk-top-accessories/cork-round-style-pen-holder,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-horeca-range,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-horeca-range/cork-credit-card-holder,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-horeca-range/cork-dessert-display-tray-with-glass,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-horeca-range/cork-juice-dispenser,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-horeca-range/round-shape-cork-ice-storage-box,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-laptop-bag-and-wallet,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-laptop-bag-and-wallet/cork-clip-card-holder,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-laptop-bag-and-wallet/cork-laptop-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-laptop-bag-and-wallet/cork-passport-holder,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-laptop-bag-and-wallet/cork-wallet-for-men,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-plant-decorate,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-plant-decorate/aqua-cork-planter,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-plant-decorate/choco-chip-cork-planter,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-plant-decorate/cork-multicolored-planter,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-plant-decorate/cork-round-planter,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-gift-boxes,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-gift-boxes/cork-gift-box,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-gift-boxes/cork-gift-boxes,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-gift-boxes/cork-wine-boxes,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-gift-boxes/cork-wine-gift-box,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-lighting,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-lighting/cork-decorative-table-lamp,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-lighting/cork-hanging-lamp,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-lighting/square-shaped-cork-table-lamp,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-premium-lighting/tall-cork-table-lamp,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-serving-decorate,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-serving-decorate/cork-dining-table-mat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-serving-decorate/cork-serving-tray,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-serving-decorate/natural-cork-table-mat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-serving-decorate/olive-cork-table-mat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-sheet,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-sheet/1mm-medium-grain-cork-sheet,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-sheet/2mm-medium-grain-cork-sheet,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-sheet/3mm-medium-grain-cork-sheet,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-sheet/4mm-medium-grain-cork-sheet,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-yoga-accessories,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-yoga-accessories/cork-fabric-yoga-mat-latex,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-yoga-accessories/cork-rubberized-yoga-mat-latex,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-yoga-accessories/fully-rubberized-3mm-yoga-mat,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/eco-products/cork-yoga-accessories/yoga-mat-cork-fabric-eva,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/faridabad/corporate-gifts,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/ghaziabad/corporate-gifts,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/greater-noida/corporate-gifts,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/gurgaon/corporate-gifts,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/industries,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/keychains,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/keychains/bulk-keychains,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/keychains/corporate-keychains,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/keychains/logo-printed-keychains,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/keychains/personalized-keychains,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/keychains/promotional-keychains,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/locations,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/mugs,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/mugs/bulk-mugs,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/mugs/corporate-mugs,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/mugs/logo-printed-mugs,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/mugs/personalized-mugs,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/mugs/promotional-mugs,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/new-year-2027,seasonal landing,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/new-year-2027/hampers/executive-notebook-pen-bottle-kit,seasonal landing,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/new-year-2027/hampers/notebook-pen-bottle-gift-kit,seasonal landing,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/noida/corporate-gifts,location page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/notebooks-diaries,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/notebooks-diaries/bulk-notebooks-diaries,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/notebooks-diaries/corporate-notebooks-diaries,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/notebooks-diaries/logo-printed-notebooks-diaries,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/notebooks-diaries/personalized-notebooks-diaries,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/office-and-writing,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder/a4-file-storage-box,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder/a4-professional-document-file,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder/expandable-accordion-file-folder,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder/leather-executive-file-folder,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder/mesh-zipper-document-bag,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/file-and-folder/plastic-a4-clip-file,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card/double-layer-printed-lanyard-id-card,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card/eco-friendly-lanyard-id-card,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card/premium-polyester-lanyard-id-card,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card/satin-lanyard-transparent-id-card,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card/tubular-lanyard-printed-id-card,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/lanyard-and-id-card/woven-branded-lanyard-pvc-id-card,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets/a5-hardbound-ruled-notebook,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets/a5-premium-hardcover-notebook,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets/a5-spiral-bound-notebook,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets/eco-friendly-cork-notebook,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets/executive-a5-pu-leather-diary,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/notebooks-and-diary-sets/premium-notebook-diary-gift-set,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set/deluxe-pen-writing-set,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set/dual-stylus-ball-pen,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set/economy-ball-pen,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set/executive-pen-gift-set,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set/premium-metal-ball-pen,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-and-writing/pen-and-writing-set/smooth-writing-gel-pen,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/office-stationery,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/office-stationery/bulk-office-stationery,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/office-stationery/corporate-office-stationery,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/office-stationery/logo-printed-office-stationery,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/office-stationery/promotional-office-stationery,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/pens,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/pens/bulk-pens,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/pens/corporate-pens,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/pens/logo-printed-pens,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/pens/promotional-pens,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/privacy-policy,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/shirts,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/shirts/bulk-shirts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/shirts/corporate-shirts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/shirts/logo-printed-shirts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/shirts/personalized-shirts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/shirts/promotional-shirts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/sitemap,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/solutions,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/branded-bags-and-travel-merchandise,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/branded-computer-accessories,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/branded-notebooks-and-diaries,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-diwali-gifts,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-gifting-guides,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-gifts,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-gifts-and-branded-merchandise,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-gifts-for-clients,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-gifts-for-employees,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-technology-gifts,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/corporate-uniforms-and-shirts,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-branded-bottles,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-corporate-apparel,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-corporate-backpacks,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-corporate-drinkware,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-corporate-winter-wear,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-lanyards-and-id-cards,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-office-files-and-folders,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-pens-and-writing-sets,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-polo-t-shirts,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-promotional-caps,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-promotional-keychains,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-t-shirts-with-logo,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-tote-bags,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/custom-trophies-and-mementos,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/eco-friendly-corporate-gifts,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/employee-welcome-kits,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/event-merchandise,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/industry-specific-corporate-gifting,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/solutions/promotional-products-and-branded-merchandise,solution page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/t-shirts,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/t-shirts/bulk-t-shirt-printing,programmatic page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/t-shirts/corporate-t-shirts,programmatic page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/t-shirts/logo-printed-t-shirts,programmatic page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/t-shirts/personalized-t-shirts,programmatic page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/t-shirts/promotional-t-shirts,programmatic page,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/tech-gifts,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/tech-gifts/bulk-tech-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/tech-gifts/corporate-tech-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/tech-gifts/logo-printed-tech-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/tech-gifts/promotional-tech-gifts,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/technology-accessories,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/bluetooth-ultra-slim-mouse,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/classic-optical-usb-mouse,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/compact-wireless-keyboard,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/ergonomic-professional-mouse,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/multi-device-bluetooth-keyboard,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/professional-mechanical-keyboard,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/standard-wired-office-keyboard,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/computer-accessories/wireless-silent-mouse,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/desktop-and-mousepad,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/desktop-and-mousepad/anti-slip-rubber-mouse-pad,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/desktop-and-mousepad/extended-gaming-mouse-pad,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/desktop-and-mousepad/round-pu-leather-mouse-pad,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/desktop-and-mousepad/xl-desktop-mouse-pad,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/power-banks,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/power-banks/10000mah-slim-power-bank,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/power-banks/20000mah-fast-charging-power-bank,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/power-banks/mini-pocket-power-bank-5000mah,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/power-banks/solar-portable-power-bank-10000mah,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/power-banks/wireless-charging-power-bank-10000mah,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/wireless-charging,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/wireless-charging/3-in-1-wireless-charging-dock,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/wireless-charging/fast-charging-wireless-pad,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/wireless-charging/magsafe-compatible-wireless-charger,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/wireless-charging/wireless-charger-stand,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/technology-accessories/wireless-charging/wooden-finish-wireless-charger,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento,category,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento,subcategory,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento/elegant-crystal-award-trophy,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento/golden-excellence-award-trophy,product,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento/premium-acrylic-award-trophy,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento/shield-style-award-trophy,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento/silver-star-achievement-trophy,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/trophy-and-momento/trophy-and-momento/wooden-plaque-award-trophy,product,NO,YES,ADDED: product restored by new index policy,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/use-cases,static/other page,YES,YES,unchanged,200,"index, follow;index, follow, max-image-preview:large, max-snippet:-1",YES
+https://printkee.com/welcome-kits,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/welcome-kits/bulk-welcome-kits,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/welcome-kits/corporate-welcome-kits,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/welcome-kits/logo-printed-welcome-kits,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/welcome-kits/personalized-welcome-kits,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/winter-wear,programmatic topic hub,YES,YES,unchanged,200,"index, follow",YES
+https://printkee.com/winter-wear/bulk-winter-wear,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/winter-wear/corporate-winter-wear,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/winter-wear/logo-printed-winter-wear,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/winter-wear/personalized-winter-wear,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO
+https://printkee.com/winter-wear/promotional-winter-wear,programmatic intent page,YES,NO,REMOVED: consolidated to topic hub via canonical,200,"index, follow",NO

@@ -18,7 +18,7 @@ import ProductCTA from "./category/ProductCTA";
 import productContent from "../data/productcontent";
 import { recordProductView } from "../utils/recentlyViewed";
 import { trackViewItem } from "../utils/analytics";
-import { BUSINESS } from "../lib/siteConfig";
+import { BUSINESS, toPublicProductSlug } from "../lib/siteConfig";
 
 const SingleProductDisplay = ({
   productData,
@@ -311,24 +311,20 @@ const SingleProductDisplay = ({
             >
               {relatedProducts.map((relProd, i) => (
                 <SwiperSlide key={i}>
-                  <button
+                  {/* A real <a href> so crawlers can follow related-product links. */}
+                  <Link
+                    href={`/${categorySlug}/${subcategorySlug}/${encodeURIComponent(toPublicProductSlug(relProd.slug))}`}
                     className={styles["related-product-card"]}
-                    onClick={() => {
-                      router.push(
-                        `/${categorySlug}/${subcategorySlug}/${relProd.slug}`
-                      );
-                      window.scrollTo({ top: 0, behavior: "smooth" });
-                    }}
                   >
                     <Image
                       width={360}
                       height={360}
                       src={relProd.images?.[0]?.url || "/assets/placeholder.webp"}
-                      alt={relProd.name}
+                      alt={relProd.images?.[0]?.altText || relProd.name}
                       className={styles["related-product-image"]}
                     />
                     <p className={styles["related-product-name"]}>{relProd.name}</p>
-                  </button>
+                  </Link>
                 </SwiperSlide>
               ))}
             </Swiper>

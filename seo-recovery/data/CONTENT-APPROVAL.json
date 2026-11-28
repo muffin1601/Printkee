@@ -1,0 +1,9 @@
+{
+  "approved_by": "owner in this conversation",
+  "approved_change": "29 non-held description.long revisions; five unsupported polo sibling-style sentences removed, 24 SKU-series sentences qualified",
+  "reviewed_plan_sha256": "c12680a594b4efd79d840ff67c5869b9a4644d3803394f5792f502c6f5d67235",
+  "original_plan_sha256": "e5225eebe3d6755c5313ea92a92b7caf094bf1bf3e34df1551940261119975a0",
+  "all_90_holds_remain_skipped": true,
+  "healthy_deployment_and_backup_required": true,
+  "production_applied": false
+}

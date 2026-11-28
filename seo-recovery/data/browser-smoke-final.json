@@ -1,0 +1,28 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "sampled_paths": [
+    "/",
+    "/new-year-2027",
+    "/collection/welcome-kits/executive-employee-welcome-kit",
+    "/solutions/custom-corporate-backpacks",
+    "/contact",
+    "/search",
+    "/login",
+    "/customize/cap"
+  ],
+  "horizontal_overflow_observed": false,
+  "backpack_solution_product_links": 6,
+  "customizer_canvases": 2,
+  "enquiry": {
+    "mocked_post_paths": [
+      "/api/crm-lead",
+      "/api/send-email"
+    ],
+    "modal_closed": true,
+    "real_messages_sent": false
+  },
+  "production_browser_validation": false
+}

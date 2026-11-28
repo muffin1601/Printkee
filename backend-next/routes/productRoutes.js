@@ -156,11 +156,14 @@ router.get(
     });
     if (!subcategory) return fail(res, 404, "Subcategory not found");
 
+    // Only public products may be linked: drafts/archived items would create internal 404s.
     const relatedProducts = await Product.find({
       category: category._id,
       subcategory: subcategory._id,
-      slug: { $ne: productSlug },
+      $expr: { $ne: [{ $trim: { input: "$slug" } }, productSlug.trim()] },
       isActive: true,
+      status: "published",
+      deletedAt: null,
     })
       .limit(8)
       .select("name slug price salePrice images ratings isFeatured");

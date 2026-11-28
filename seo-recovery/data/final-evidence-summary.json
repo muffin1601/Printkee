@@ -1,0 +1,32 @@
+{
+  "live_urls": 580,
+  "live_status": {
+    "200": 497,
+    "404": 83
+  },
+  "live_sitemap": 216,
+  "local_sitemap": 372,
+  "products": 234,
+  "local_technically_indexable_products": 234,
+  "live_technically_indexable_products": 18,
+  "held_products": 90,
+  "prior_review_ready": 11,
+  "nonheld_staged_candidates": 144,
+  "protected_historical_urls": 181,
+  "queue_candidates": 282,
+  "approved_plan_sha256": "e5225eebe3d6755c5313ea92a92b7caf094bf1bf3e34df1551940261119975a0",
+  "current_plan_sha256": "c12680a594b4efd79d840ff67c5869b9a4644d3803394f5792f502c6f5d67235",
+  "changed_nonheld": 29,
+  "changed_held": 7,
+  "reconciliation_rows": 580,
+  "available_gsc_union": 457,
+  "original_nonindexed_rows": 374,
+  "repaired_404s": 47,
+  "repaired_404s_local_pass": 47,
+  "original_genuine_404s": 7,
+  "genuine_404s_local_pass": 7,
+  "local_status": {
+    "200": 556,
+    "404": 24
+  }
+}

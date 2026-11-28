@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "required_deliverables": 10,
+  "production_url_rows": 580,
+  "product_rows": 234,
+  "held_rows": 90,
+  "queue_rows": 282,
+  "top_10": 10,
+  "remaining_queue": 272,
+  "production_changes_applied": false
+}
