@@ -91,6 +91,8 @@ export default function DiwaliHamperProduct({ hamper }) {
         onClose={() => setEnquiryOpen(false)}
         image={hamper.image}
         description={`New Year 2027 price enquiry for ${hamper.name}. Tell us your quantity and branding needs for a tailored corporate gifting quote.`}
+        productName={hamper.name}
+        formName="New Year 2027 hamper enquiry"
       />
     </main>
   );

@@ -23,6 +23,8 @@ const NewYear2027Client = ({ banner, sections }) => {
   const openEnquiry = useCallback((product) => {
     setEnquiry({
       image: product?.image || "",
+      productName: product?.name,
+      productCode: product?.sku,
       description: product?.name
         ? `New Year 2027 gifting enquiry for ${product.name}${
             product.sku ? ` (${product.sku})` : ""
@@ -101,6 +103,9 @@ const NewYear2027Client = ({ banner, sections }) => {
         onClose={closeEnquiry}
         image={enquiry?.image}
         description={enquiry?.description}
+        productName={enquiry?.productName}
+        productCode={enquiry?.productCode}
+        formName="New Year 2027 enquiry"
         onSuccess={fireConfetti}
       />
     </div>

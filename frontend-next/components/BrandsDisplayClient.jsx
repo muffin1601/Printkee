@@ -23,7 +23,7 @@ const BrandsDisplayClient = ({ brand, brandInfo }) => {
 
   const handleLeadSubmit = async (e) => {
     e.preventDefault();
-    const { ok } = await submitLead({ ...leadData, source: "brand_catalogue" });
+    const { ok } = await submitLead({ ...leadData, source: "brand_catalogue", formName: "Brand catalogue download", productName: brandInfo?.name ? `${brandInfo.name} catalogue` : undefined });
 
     if (!ok) {
       alert("Something went wrong. Please try again later.");

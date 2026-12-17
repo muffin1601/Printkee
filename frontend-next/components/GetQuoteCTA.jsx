@@ -83,6 +83,7 @@ const GetQuoteCTA = () => {
         onClose={() => setShowModal(false)}
         image="/assets/t-shirt.jpg"
         description="Let us help you create the perfect customized gift for your business."
+        formName="Get a quote"
       />
     </>
   );

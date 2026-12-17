@@ -15,7 +15,7 @@ const perks = [
 
 /* `onSuccess` is optional — existing callers omit it and keep the old
    behaviour. It fires only after the lead is genuinely accepted. */
-const EnquiryModal = ({ isOpen, onClose, image, description, onSuccess }) => {
+const EnquiryModal = ({ isOpen, onClose, image, description, onSuccess, productName, productCode, formName = "Enquiry form" }) => {
   const [formData, setFormData] = useState({
     name: "", company: "", email: "", phone: "", requirement: "",
   });
@@ -28,7 +28,7 @@ const EnquiryModal = ({ isOpen, onClose, image, description, onSuccess }) => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-    const { ok } = await submitLead(formData);
+    const { ok } = await submitLead({ ...formData, productName, productCode, formName });
     if (ok) {
       onSuccess?.();
       alert("Thank you! Your inquiry has been submitted.");

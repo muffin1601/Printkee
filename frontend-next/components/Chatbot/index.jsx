@@ -75,7 +75,7 @@ const Chatbot = () => {
     setFormData(updatedData);
 
     if (step === chatSteps.length - 1) {
-      await submitLead({ ...updatedData, source: "Chatbot" });
+      await submitLead({ ...updatedData, source: "Chatbot", formName: "Chatbot" });
       return botReply({ text: "🎉 Thanks! Our team will contact you shortly." });
     }
 

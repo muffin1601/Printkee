@@ -348,6 +348,9 @@ const SingleProductDisplay = ({
         onClose={() => setShowModal(false)}
         image={productData.images?.[0]?.url}
         description={`Get a personalized quote for ${productData.name}.`}
+        productName={productData.name}
+        productCode={productData.sku}
+        formName="Product enquiry"
       />
     </>
   );

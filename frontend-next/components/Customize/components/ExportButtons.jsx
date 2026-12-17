@@ -106,6 +106,21 @@ const ExportButtons = ({ thumbnailCanvasRefs, viewStates }) => {
       pdf.save("customized-design.pdf");
 
       if (phone !== "9990590321") {
+        // CRM first and independently: an email failure must never stop the lead reaching the CRM.
+        try {
+          const crmRes = await fetch("/api/crm-lead", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              companyname, phone, message, sizes: JSON.stringify(sizes || {}),
+              formName: "Customize design (PDF download)",
+              pageUrl: typeof window !== "undefined" ? window.location.href : undefined,
+            }),
+          });
+          if (!crmRes.ok) console.error("crm-lead failed:", crmRes.status);
+        } catch (crmErr) {
+          console.error("crm-lead request failed:", crmErr?.message);
+        }
         const formData = new FormData();
         formData.append("pdf", file);
         formData.append("companyname", companyname);
@@ -120,14 +135,6 @@ const ExportButtons = ({ thumbnailCanvasRefs, viewStates }) => {
         if (!emailRes.ok) {
           console.error("send-email failed:", await emailRes.text().catch(() => ""));
         }
-
-        await fetch("/api/crm-lead", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            },
-          body: JSON.stringify({ companyname, phone, message }),
-        });
       }
 
       toast.success("PDF downloaded successfully!");

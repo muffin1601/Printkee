@@ -18,7 +18,12 @@ import axios from "axios";
  *     just makes them submit again.
  *   - `crmOk` / `emailOk` remain available for callers that need detail.
  */
-export const submitLead = async (data) => {
+export const submitLead = async (input) => {
+  // The page the visitor enquired from travels with every lead.
+  const data = {
+    ...input,
+    pageUrl: input?.pageUrl || (typeof window !== "undefined" ? window.location.href : undefined),
+  };
   const toCrm = (async () => {
     try {
       const res = await fetch("/api/crm-lead", {

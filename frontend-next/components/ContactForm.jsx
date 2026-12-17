@@ -21,7 +21,7 @@ const ContactForm = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    const { ok } = await submitLead(formData);
+    const { ok } = await submitLead({ ...formData, formName: "Contact page" });
     if (ok) {
       alert("Thank you! Your message has been sent.");
       setFormData({ name: "", company: "", email: "", phone: "", requirement: "" });
